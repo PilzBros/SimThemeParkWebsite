@@ -103,6 +103,7 @@ DEFAULTS = {
     "gaps": {
         "dynamic": ["/cgi-bin/", "/servlet/", "/servlets/"],
     },
+    "substitute": {"hosts": [], "note": ""},
     "download": {
         "scope": [],
         "match_type": "domain",

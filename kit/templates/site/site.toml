@@ -113,6 +113,10 @@ issue_ref_patterns = []
 [gaps]
 dynamic = ["/cgi-bin/", "/servlet/", "/servlets/"]   # path parts of server programs (forms, chat, search)
 
+[substitute]
+hosts = []                            # sister hosts with the same paths; their files fill gaps (see the kit README)
+note = ""                             # text of the MISSING.md block; empty = the kit text
+
 [download]
 scope = []                            # host or host/path, for example ["simcity.com"]
 match_type = "domain"

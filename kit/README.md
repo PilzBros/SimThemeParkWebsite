@@ -203,6 +203,7 @@ The free plan allows 20,000 files for each site and 25 MiB for each file. Put fi
 - Each page shows its latest *real* capture from the official dates of the site.
 - Maintenance, redirect, login, error, parked and spam captures are not real. `[versions]` in `site.toml` tells the kit how to find them.
 - A frame set and an archived redirect page (`<meta http-equiv="refresh">`) are real pages, also with little text. When all captures of a page are short (a menu in a frame), the short captures are real.
+- A text/html capture at the address of a file (for example `.gif`, `.jpg`, `.swf` or `.js`) is not a page. It is an error page or a redirect page of the server.
 - Set `[versions] redirects_are_pages = false` when a redirect must not be a version. Then a page that only sends the browser on at once (refresh of 0 seconds, almost no text) is not real.
 - An archived redirect page of 0 or 1 seconds is not indexed and is not in the sitemap. The build changes its address to our page, as it does for links.
 - The official dates include the full last day: `end = "2000-08-14"` includes a capture at 23:00 on that day.
@@ -280,6 +281,33 @@ The tool finds the reason for each address in the capture index and the fetch lo
 
 `[gaps] dynamic` in `site.toml` lists the path parts of server programs, for example `/cgi-bin/`. These addresses get the reason "server program".
 
+### Files from a sister site
+
+Some sites had a sister site from the same agency, with the same paths, for example a European site with the same layout. When the Internet Archive lost a file of our site but has the sister site's file at the same path, the sister file can fill the gap:
+
+1. Put the sister host in `site.toml`:
+
+   ```toml
+   [substitute]
+   hosts = ["sister.example.com"]
+   note = ""        # text of the MISSING.md block; empty = the kit text
+   ```
+
+2. Get the index and the captures of the sister site. The `cdx` tool also indexes the `[substitute]` hosts. `download --substitute` gets all captures of these hosts into the raw store:
+
+   ```bash
+   bash kit/wsk.sh cdx <site>
+   bash kit/wsk.sh download <site> --substitute
+   ```
+
+3. Do `bash kit/wsk.sh place <site>` again.
+
+- The tool uses a sister file only when a page of our site uses the path and our hosts have no file there. A file of our hosts always wins. An HTML error page at the address of an image is not a file.
+- The tool finds the paths in the page versions that the PAGE HISTORY bar shows, in the query pages, and in the scripts and style sheets.
+- Sister pages are not used. Our site shows only the pages of our hosts.
+- In `manifest.json`, each sister file has `"substitute": true`, its real address (`original`) and the address that the page used (`substitute_for`).
+- The tool writes the list of sister files in a block of `MISSING.md`. Thus, nobody thinks that they are captures of our hosts.
+
 ### Downloads on another host
 
 Old download pages often link to files on a different host, for example `download.microsoft.com`. To keep these files and to link them to their captures:
@@ -326,6 +354,7 @@ Each site has its settings in `sites/<site>/site.toml`. The template from `new_s
 | `[checks]` | File limit and extra issue-name patterns. |
 | `[gaps]` | Path parts of server programs, for the `gaps` tool. |
 | `[download]` | Hosts and paths to download, and patterns to skip. |
+| `[substitute]` | Sister hosts with the same paths, whose files can fill gaps. |
 
 ## Keep the kit copy up to date
 
@@ -368,4 +397,4 @@ Text that we write must obey ASD-STE100. This includes READMEs, `MISSING.md`, th
 bash tests/run_tests.sh
 ```
 
-The tests do not use the network. They test the version rule, the store paths, the site paths, the cross-links, the issue-reference check, the commit hook, the build of an empty site, the versions build from captures, and the `place` and `localize` steps on a site in a folder of a shared IIS host.
+The tests do not use the network. They test the version rule, the store paths, the site paths, the cross-links, the issue-reference check, the commit hook, the build of an empty site, the versions build from captures, the `place` and `localize` steps on a site in a folder of a shared IIS host, and the files from a sister site.
