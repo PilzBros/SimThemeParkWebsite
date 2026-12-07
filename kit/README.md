@@ -163,7 +163,7 @@ The output goes into `sites/<site>/public`. The build does these steps. When a s
 | Step | Tool | Function |
 | --- | --- | --- |
 | 1 | Hugo | Makes the site from `sites/<site>/`. |
-| 2 | `normalize_charset` | Changes all pages to UTF-8. |
+| 2 | `normalize_charset` | Changes all pages, scripts and style sheets to UTF-8. |
 | 3 | `versions` | Shows the latest capture on each page. Adds the PAGE HISTORY bar and the `/history/` pages. Makes redirect pages for the other addresses of a page (for example `default.asp`). |
 | 4 | `localize` | Changes links to the original host into links to our files. Sends links to pages outside the site and links to FTP files (`ftp://`) to the Wayback Machine. Adds `_headers` rules for `.php`, `.phtml`, `.asp`, `.aspx`, `.shtml`, `.jsp` and `.cfm` pages. |
 | 4b | `contents` | When `[contents] enabled = true`: makes a page with a link to each recovered page. `[contents] intro` replaces the text below the heading. The top bar of the archive notice gets the buttons **HOME** and **ALL PAGES**. Use it when the menu of the old site is a lost Flash movie. |
@@ -306,7 +306,7 @@ scope = ["new.example.com", "old.example.com/us/"]
 
 ### Images that were not archived
 
-Old crawls often kept a page but not its images. Then the browser shows a broken-image icon for each image. Set `[placeholders] enabled = true` to show a box of the same size in the site colours, with the alt text of the image. Also set `[placeholders] flash = true` to show a box of the same size for each Flash movie (`<object>` or `<embed>`) whose `.swf` file was not archived. Without it, the Flash player shows a large error panel. The box removes the link to the missing file, thus the `gaps` tool does not find it. Write these files in `MISSING.md` yourself. The build changes only the output; `captures/` and `static/` do not change. The links around the images stay. A small script does the same for rollover images that a page script loads.
+Old crawls often kept a page but not its images. Then the browser shows a broken-image icon for each image. Set `[placeholders] enabled = true` to show a box of the same size in the site colours, with the alt text of the image. Also set `[placeholders] flash = true` to show a box of the same size for each Flash movie (`<object>` or `<embed>`) whose `.swf` file was not archived. Without it, the Flash player shows a large error panel. The box removes the link to the missing file, thus the `gaps` tool does not find it. Write these files in `MISSING.md` yourself. To get the list of these files, build with `WSK_PLACEHOLDER_LIST=<file>`. The file gets one line for each missing image or Flash movie and each page that uses it (spacer images are not in the list). The build changes only the output; `captures/` and `static/` do not change. The links around the images stay. A small script does the same for rollover images that a page script loads.
 
 A spacer image (for example `clear.gif`, or an image of 2 pixels or less) gets a transparent placeholder with no box. When a site uses a spacer image with a different name, put the file name in `[placeholders] spacers`, for example `spacers = ["P2.gif"]`.
 
