@@ -12,6 +12,7 @@ language = "en"
 hugo = true                           # false: copy static/ only, no Hugo
 case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
 ignore_query = []                     # query parameters that do not change the page, for example ["sid"]
+moved_hosts = []                      # hosts that had the same site at other times (the site moved), for example ["old.example.com"]
 origin = ""                           # for Wayback links, for example "http://www.microsoft.com" (default: http://www.<first original host>)
 
 [official]
@@ -41,6 +42,8 @@ body_fg = "#000000"
 link = "#003399"
 accent = "#AA0000"                    # older-version state and year titles
 old_bg = "#FFF1C9"                    # background of the bar on an older version
+strong = ""                           # bold text in the PAGE HISTORY bar (default: header_bg); use a light colour on a dark page
+muted = ""                            # grey notes in the versions menu (default: #777 and #555); use a light colour on a dark page
 font = "Arial,Helvetica,sans-serif"
 font_size = "8pt"
 width = "764px"
@@ -83,9 +86,11 @@ min_text_chars = 200
 redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
 exclude = []                          # path prefixes with no history (forums)
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+query_pages = []                      # query parameters that make a page with history, for example ["languageCode"]
 
 [placeholders]
 enabled = false                       # true: a box with the alt text for each image that was not archived
+flash = false                         # true: also a box for each Flash movie (.swf) that was not archived
 fill = ""                             # default: [theme] body_bg
 border = ""                           # default: [theme] accent
 text = ""                             # default: [theme] body_fg
@@ -98,6 +103,7 @@ wayback_hosts = []                    # links to files on these hosts go to thei
 
 [crosslinks]
 enabled = true
+live = []                             # our hosts to link to before they are live in linkmap.toml, for example ["simcity4.pilzbros.com"]
 
 [contents]
 enabled = false                       # true: make a page with a link to each recovered page
