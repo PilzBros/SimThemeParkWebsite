@@ -7,18 +7,19 @@ id = "simthemepark"
 name = "SimThemePark Archive"               # site name for search engines
 game = "SimThemePark"                       # game name in the banner and the JSON-LD
 host = "simthemepark.pilzbros.com"                       # our host
-original_hosts = ["simthemepark.com"]
+original_hosts = ["simthemepark.com"]                   # for example ["simcity.com"]; first one is the main one
 language = "en"
 hugo = true                           # false: copy static/ only, no Hugo
-case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
+case_insensitive = true              # true: the old server ignored the case of paths (IIS); use lowercase paths
 ignore_query = []                     # query parameters that do not change the page, for example ["sid"]
+moved_hosts = []                      # hosts that had the same site at other times (the site moved), for example ["old.example.com"]
 origin = ""                           # for Wayback links, for example "http://www.microsoft.com" (default: http://www.<first original host>)
 
 [official]
 # The time when the site was official. Captures outside these dates are not
 # used as page versions (for example parked or spam pages after the domain lapsed).
-start = "1990-01-01"
-end = "2099-12-31"
+start = "1999-11-01"
+end = "2002-12-31"
 
 [paths]
 versions = "versions.json"
@@ -27,43 +28,49 @@ known_missing = "known_missing.txt"
 public = "public"
 
 [rights]
-holder = ""                           # for example "Electronic Arts Inc."
-companies = []                        # companies that do not host or endorse the site
-wayback = ""                          # Wayback link in the banner (default: the main original host)
+holder = "Electronic Arts Inc."                           # for example "Electronic Arts Inc."
+companies = ["Electronic Arts", "Bullfrog Productions"]                        # companies that do not host or endorse the site
+wayback = "https://web.archive.org/web/2000*/simthemepark.com"                          # Wayback link in the banner (default: the main original host)
 
 [theme]
+# From the US pages of 2000 and 2001: navy page (#172C6F), white text,
+# yellow links (#FFFF00) and Comic Sans MS. The orange (#FF9900) is from the
+# 1999 tour page.
 # Colours, font and width of the banner and the PAGE HISTORY bar.
 # Take them from the old site.
-header_bg = "#333333"
-header_fg = "#FFFFFF"
-body_bg = "#FFFFF0"
-body_fg = "#000000"
-link = "#003399"
-accent = "#AA0000"                    # older-version state and year titles
-old_bg = "#FFF1C9"                    # background of the bar on an older version
-font = "Arial,Helvetica,sans-serif"
+header_bg = "#0E1C4A"
+header_fg = "#FFFF00"
+body_bg = "#172C6F"
+body_fg = "#FFFFFF"
+link = "#FFFF00"
+accent = "#FF9900"                    # older-version state and year titles
+old_bg = "#3A2A10"                    # background of the bar on an older version
+old_fg = "#0E1C4A"                           # text of the OLDER VERSION label (default: header_fg); use a dark colour on a light accent
+strong = "#FFFF00"                           # bold text in the PAGE HISTORY bar (default: header_bg); use a light colour on a dark page
+muted = "#C8D2F0"                            # grey notes in the versions menu (default: #777 and #555); use a light colour on a dark page
+font = "'Comic Sans MS',Arial,Helvetica,sans-serif"
 font_size = "8pt"
-width = "764px"
+width = "760px"
 
 [banner]
 label = ""                            # default: UNOFFICIAL ARCHIVE — NOT AN <first company> WEBSITE
-era = ""                              # for example "1999 to 2003"
+era = "1999 to 2002"                              # for example "1999 to 2003"
 text = ""                             # full text in HTML; empty = the kit text
 
 [seo]
 site_name = ""                        # default: [site] name
 title_suffix = " | SimThemePark Archive"
-image = ""                            # share image, for example "/images/share.png"
-home_description = ""
-default_description = ""
+image = "/_archive/share.png"                            # share image, for example "/images/share.png"
+home_description = "The SimThemePark website from 1999 to 2002, rebuilt from the Internet Archive: the game, rides, screenshots, downloads, patches and the Theme Park World pages of the same site."
+default_description = "A page from the SimThemePark website (simthemepark.com, 1999 to 2002), rebuilt from captures in the Internet Archive."
 noindex = ["404.html"]
 
 [seo.game]
 name = "SimThemePark"
-platform = "PC"
-date_published = ""
-developer = ""
-publisher = ""
+platform = "Windows"
+date_published = "1999-11-01"
+developer = "Bullfrog Productions"
+publisher = "Electronic Arts"
 
 # [[seo.descriptions]]                # first match gives the description
 # prefix = "news/"
@@ -83,9 +90,11 @@ min_text_chars = 200
 redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
 exclude = []                          # path prefixes with no history (forums)
 index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+query_pages = []                      # query parameters that make a page with history, for example ["languageCode"]
 
 [placeholders]
-enabled = false                       # true: a box with the alt text for each image that was not archived
+enabled = true                       # true: a box with the alt text for each image that was not archived
+flash = true                         # true: also a box for each Flash movie (.swf) that was not archived
 fill = ""                             # default: [theme] body_bg
 border = ""                           # default: [theme] accent
 text = ""                             # default: [theme] body_fg
@@ -98,9 +107,10 @@ wayback_hosts = []                    # links to files on these hosts go to thei
 
 [crosslinks]
 enabled = true
+live = []                             # our hosts to link to before they are live in linkmap.toml, for example ["simcity4.pilzbros.com"]
 
 [contents]
-enabled = false                       # true: make a page with a link to each recovered page
+enabled = true                       # true: make a page with a link to each recovered page
 path = "/contents/"
 banner_link = true                    # buttons HOME and ALL PAGES in the archive notice
 sections = []                         # headings for folders, for example [["/gallery/", "Galleries"]]
@@ -116,10 +126,10 @@ dynamic = ["/cgi-bin/", "/servlet/", "/servlets/"]   # path parts of server prog
 [substitute]
 # The European sister site (Theme Park World) came from the same agency and
 # used the same paths. Its files fill the gaps of the US site.
-hosts = ["themeparkworld.com"]
-note = ""
+hosts = ["themeparkworld.com"]                            # sister hosts with the same paths; their files fill gaps (see the kit README)
+note = ""                             # text of the MISSING.md block; empty = the kit text
 
 [download]
-scope = ["simthemepark.com"]
+scope = ["simthemepark.com"]                            # host or host/path, for example ["simcity.com"]
 match_type = "domain"
 exclude = []                          # regex of original URLs to skip
