@@ -27,6 +27,8 @@ change. It runs after versions and before sitemap. For each page:
      them as text/html.
   9. A page in a [site] host_prefix folder resolves its links on its own
      original host, so that "/img/a.gif" goes to "/<folder>/img/a.gif".
+     This is also so when we do not have the file, so that the gap lists
+     have the address on our site.
  10. A link to a file on a host in [localize] wayback_hosts (for example the
      downloads on download.microsoft.com) goes to a capture of that file in
      cdx/external.cdx (the "id_" address, which gives the file): the latest
@@ -114,7 +116,7 @@ class Localizer:
         own = site["site"]["host"].lower()
         self.live = [e for e in crosslinks.live_entries(site, crosslinks.load_map()) if e["to"] != own]
         self.stats = {"local": 0, "query": 0, "wayback": 0, "history file": 0, "script path": 0,
-                      "wayback file": 0, "wayback ftp": 0, "lowercase": 0}
+                      "wayback file": 0, "wayback ftp": 0, "missing, same form": 0}
 
     # ---- helpers ---------------------------------------------------------
     def exists(self, path):
@@ -179,10 +181,11 @@ class Localizer:
             ts = self.page_ts_of(rel)
             self.stats["wayback"] += 1
             return "https://web.archive.org/web/%s/%s%s" % (ts, orig, frag)
-        elif self.sp.ci and path != self._as_given(base_url, raw):
+        elif (self.sp.ci or self.sp.host_prefix or self.sp.alias) and path != self._as_given(base_url, raw):
             # We do not have the file, but the link must have the same form
-            # as the other links, so that the gap lists have one address.
-            self.stats["lowercase"] += 1
+            # as the other links (lowercase, in the folder of its host, on the
+            # main folder of a copy), so that the gap lists have one address.
+            self.stats["missing, same form"] += 1
             q = "?" + p.query if p.query else ""
             return urllib.parse.quote(path, safe="/%~._-") + q + frag
         else:

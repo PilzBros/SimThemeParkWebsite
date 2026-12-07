@@ -90,7 +90,8 @@ DEFAULTS = {
         "index_to_dir": "if-page",
         "query_pages": [],
     },
-    "placeholders": {"enabled": False, "flash": False, "fill": "", "border": "", "text": ""},
+    "placeholders": {"enabled": False, "flash": False, "fill": "", "border": "", "text": "",
+                     "spacers": []},
     "flash": {
         "ruffle_url": "https://unpkg.com/@ruffle-rs/ruffle",
     },
@@ -98,7 +99,7 @@ DEFAULTS = {
     "frames": {"enabled": True, "height": 26},
     "crosslinks": {"enabled": True, "live": []},
     "contents": {"enabled": False, "path": "/contents/", "banner_link": True,
-                 "sections": [], "labels": {}},
+                 "sections": [], "labels": {}, "intro": ""},
     "checks": {
         "max_files": 19000,
         "max_file_bytes": 25 * 1024 * 1024,

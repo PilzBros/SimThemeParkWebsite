@@ -95,6 +95,7 @@ flash = false                         # true: also a box for each Flash movie (.
 fill = ""                             # default: [theme] body_bg
 border = ""                           # default: [theme] accent
 text = ""                             # default: [theme] body_fg
+spacers = []                          # more file names of spacer images, for example ["P2.gif"]
 
 [flash]
 ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
@@ -112,6 +113,7 @@ path = "/contents/"
 banner_link = true                    # buttons HOME and ALL PAGES in the archive notice
 sections = []                         # headings for folders, for example [["/gallery/", "Galleries"]]
 labels = {}                           # names for pages with an unclear old title
+intro = ""                            # text below the heading, in HTML; default: a text about a lost Flash menu
 
 [checks]
 max_files = 19000

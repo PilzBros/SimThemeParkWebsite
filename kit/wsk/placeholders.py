@@ -14,7 +14,8 @@ each page:
      fit, and a text that is still too long is cut. A spacer image (a name
      such as clear.gif or spacer.gif, or a width or a height of 2 pixels or
      less) and a thin image with no alt text (less than 16 pixels) get a
-     transparent placeholder with no box.
+     transparent placeholder with no box. [placeholders] spacers lists more
+     file names of spacer images, for example ["P2.gif"] (no case).
   2. The tag gets a title, when it has no title, so that a visitor can see that
      the image was not archived.
   3. When [placeholders] flash = true: each Flash movie (<object> or
@@ -158,7 +159,7 @@ def flash_box(tag, src, colours):
         html.escape(label, quote=True), FLASH_TITLE))
 
 
-def process(site, path, rel, colours, check, stats, flash=False):
+def process(site, path, rel, colours, check, stats, flash=False, spacers=()):
     text = read(path)
     if is_redirect_shim(text):
         return "skipped-redirect-page"
@@ -182,8 +183,8 @@ def process(site, path, rel, colours, check, stats, flash=False):
             return tag
         w, h = size(a.get("width")), size(a.get("height"))
         name = posixpath.basename(src.split("?", 1)[0].split("#", 1)[0])
-        spacer = bool(SPACER_RE.search(name)) or (w is not None and w <= 2) or \
-            (h is not None and h <= 2)
+        spacer = bool(SPACER_RE.search(name)) or name.lower() in spacers or \
+            (w is not None and w <= 2) or (h is not None and h <= 2)
         new_src = svg(w, h, a.get("alt", "").strip(), colours, spacer)
         stats["spacers" if spacer else "images"] += 1
         out = SRC_RE.sub(lambda s: s.group(1) + '"' + new_src + '"', tag, count=1)
@@ -232,10 +233,11 @@ def main():
     colours = {"fill": cfg["fill"] or t["body_bg"], "border": cfg["border"] or t["accent"],
                "text": cfg["text"] or t["body_fg"]}
     counts, stats = {}, {"images": 0, "spacers": 0, "flash": 0}
+    spacers = {x.lower() for x in cfg.get("spacers", [])}
     for path, rel in pages(site.public):
         if os.path.basename(path) == "404.html":
             continue
-        count(counts, process(site, path, rel, colours, args.check, stats, cfg["flash"]))
+        count(counts, process(site, path, rel, colours, args.check, stats, cfg["flash"], spacers))
     report("placeholders", "checked" if args.check else "processed", counts)
     print("  images with a placeholder: %d, spacer images made transparent: %d"
           % (stats["images"], stats["spacers"]))
