@@ -4,6 +4,7 @@ This repo has unofficial recreations of the Bullfrog SimThemePark and SimCoaster
 
 | Site | Host | Original site | Official dates |
 | --- | --- | --- | --- |
+| `simthemepark` | [simthemepark.pilzbros.com](https://simthemepark.pilzbros.com) | `simthemepark.com` (US). Some files come from the European sister site `themeparkworld.com`. | November 1999 to 2002 |
 | `simcoaster` | [simcoaster.pilzbros.com](https://simcoaster.pilzbros.com) | `simcoaster.ea.com`, `simcoaster.com` | February 2001 to 2003 |
 
 Electronic Arts published these games. Bullfrog Productions developed them. Electronic Arts and Bullfrog Productions do not host or endorse this archive.
