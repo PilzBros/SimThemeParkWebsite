@@ -1,0 +1,376 @@
+{
+ "generator": "WaybackSiteKit make_versions",
+ "note": "For each page: every distinct real capture, oldest first. The last one is the page. The build makes the PAGE HISTORY bar from this file.",
+ "pages": [
+  {
+   "page": "/bumper.html",
+   "slug": "bumper_html",
+   "urls": [
+    "/bumper.html"
+   ],
+   "captures": 62,
+   "versions": [
+    {
+     "ts": "20010218090035",
+     "rel": "history/bumper_html/20010218090035.html",
+     "url": "/bumper.html",
+     "original": "http://www.simcoaster.com:80/bumper.html",
+     "wayback": "https://web.archive.org/web/20010218090035id_/http://www.simcoaster.com:80/bumper.html",
+     "capture": "20010218090035/www.simcoaster.com/bumper.html",
+     "sha256": "b20f1244773a7b2216c3328ed265a074a080bc20b0644f4ad038ed8408c7f094",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/chalet_popup.html",
+   "slug": "chalet_popup_html",
+   "urls": [
+    "/chalet_popup.html"
+   ],
+   "captures": 27,
+   "versions": [
+    {
+     "ts": "20010521062441",
+     "rel": "history/chalet_popup_html/20010521062441.html",
+     "url": "/chalet_popup.html",
+     "original": "http://www.simcoaster.com:80/chalet_popup.html",
+     "wayback": "https://web.archive.org/web/20010521062441id_/http://www.simcoaster.com:80/chalet_popup.html",
+     "capture": "20010521062441/www.simcoaster.com/chalet_popup.html",
+     "sha256": "b457c6c694c517e4ba67917e93b7eefacf1598ffb898d107eeb8ce0cb378c180",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/design_kit_movie.html",
+   "slug": "design_kit_movie_html",
+   "urls": [
+    "/design_kit_movie.html"
+   ],
+   "captures": 41,
+   "versions": [
+    {
+     "ts": "20010220183211",
+     "rel": "history/design_kit_movie_html/20010220183211.html",
+     "url": "/design_kit_movie.html",
+     "original": "http://simcoaster.ea.com:80/design_kit_movie.html",
+     "wayback": "https://web.archive.org/web/20010220183211id_/http://simcoaster.ea.com:80/design_kit_movie.html",
+     "capture": "20010220183211/simcoaster.ea.com/design_kit_movie.html",
+     "sha256": "604029ce40424faca0b4ec4ba331f6828c3ef5e3042b6cd6af42be936d74d5ef",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/dizzy_popup.html",
+   "slug": "dizzy_popup_html",
+   "urls": [
+    "/dizzy_popup.html"
+   ],
+   "captures": 36,
+   "versions": [
+    {
+     "ts": "20010223192934",
+     "rel": "history/dizzy_popup_html/20010223192934.html",
+     "url": "/dizzy_popup.html",
+     "original": "http://www.simcoaster.com:80/dizzy_popup.html",
+     "wayback": "https://web.archive.org/web/20010223192934id_/http://www.simcoaster.com:80/dizzy_popup.html",
+     "capture": "20010223192934/www.simcoaster.com/dizzy_popup.html",
+     "sha256": "7e87f372eacb4ceb09b96c65301c2535e83dd5fe4dc33b25475e353bc2fde0c9",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/genie_popup.html",
+   "slug": "genie_popup_html",
+   "urls": [
+    "/genie_popup.html"
+   ],
+   "captures": 26,
+   "versions": [
+    {
+     "ts": "20010521062444",
+     "rel": "history/genie_popup_html/20010521062444.html",
+     "url": "/genie_popup.html",
+     "original": "http://www.simcoaster.com:80/genie_popup.html",
+     "wayback": "https://web.archive.org/web/20010521062444id_/http://www.simcoaster.com:80/genie_popup.html",
+     "capture": "20010521062444/www.simcoaster.com/genie_popup.html",
+     "sha256": "c063cfe1113a285ae4b7e62f07b3e73a9c4e26738c72eadc423c68d901e23abf",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/hypno_popup.html",
+   "slug": "hypno_popup_html",
+   "urls": [
+    "/hypno_popup.html"
+   ],
+   "captures": 24,
+   "versions": [
+    {
+     "ts": "20010215022250",
+     "rel": "history/hypno_popup_html/20010215022250.html",
+     "url": "/hypno_popup.html",
+     "original": "http://www.simcoaster.com:80/hypno_popup.html",
+     "wayback": "https://web.archive.org/web/20010215022250id_/http://www.simcoaster.com:80/hypno_popup.html",
+     "capture": "20010215022250/www.simcoaster.com/hypno_popup.html",
+     "sha256": "2894c45814580ce1e7e610365696ee43d221a52473ba8cb4f248089e5b5984f5",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/ice_ride_movie.html",
+   "slug": "ice_ride_movie_html",
+   "urls": [
+    "/ice_ride_movie.html"
+   ],
+   "captures": 32,
+   "versions": [
+    {
+     "ts": "20010220165931",
+     "rel": "history/ice_ride_movie_html/20010220165931.html",
+     "url": "/ice_ride_movie.html",
+     "original": "http://www.simcoaster.ea.com:80/ice_ride_movie.html",
+     "wayback": "https://web.archive.org/web/20010220165931id_/http://www.simcoaster.ea.com:80/ice_ride_movie.html",
+     "capture": "20010220165931/www.simcoaster.ea.com/ice_ride_movie.html",
+     "sha256": "c3733d30339cd22b2f77657dd53c402f3c1afb7bc15ac3830c1247a24173e0b1",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/iceride_popup.html",
+   "slug": "iceride_popup_html",
+   "urls": [
+    "/iceride_popup.html"
+   ],
+   "captures": 16,
+   "versions": [
+    {
+     "ts": "20010521062542",
+     "rel": "history/iceride_popup_html/20010521062542.html",
+     "url": "/iceride_popup.html",
+     "original": "http://www.simcoaster.com:80/iceride_popup.html",
+     "wayback": "https://web.archive.org/web/20010521062542id_/http://www.simcoaster.com:80/iceride_popup.html",
+     "capture": "20010521062542/www.simcoaster.com/iceride_popup.html",
+     "sha256": "03d6e17bf665e8dc771c91785d3cd20d6cfa9708ce15bb348beeaad543e7ca4b",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/inpark_popup.html",
+   "slug": "inpark_popup_html",
+   "urls": [
+    "/inpark_popup.html"
+   ],
+   "captures": 2,
+   "versions": [
+    {
+     "ts": "20011116104017",
+     "rel": "history/inpark_popup_html/20011116104017.html",
+     "url": "/inpark_popup.html",
+     "original": "http://www.simcoaster.com:80/inpark_popup.html",
+     "wayback": "https://web.archive.org/web/20011116104017id_/http://www.simcoaster.com:80/inpark_popup.html",
+     "capture": "20011116104017/www.simcoaster.com/inpark_popup.html",
+     "sha256": "466a2698d2680bf26d7bf59efe10ae3495dae29c5f57adef21fd83f54f0eccf2",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/lookdown2_popup.html",
+   "slug": "lookdown2_popup_html",
+   "urls": [
+    "/lookdown2_popup.html"
+   ],
+   "captures": 11,
+   "versions": [
+    {
+     "ts": "20010521063651",
+     "rel": "history/lookdown2_popup_html/20010521063651.html",
+     "url": "/lookdown2_popup.html",
+     "original": "http://www.simcoaster.com:80/lookdown2_popup.html",
+     "wayback": "https://web.archive.org/web/20010521063651id_/http://www.simcoaster.com:80/lookdown2_popup.html",
+     "capture": "20010521063651/www.simcoaster.com/lookdown2_popup.html",
+     "sha256": "8386a905c9d2a01cff8d63530c14ccdd79b2d51ba6d294a61e9053a1b390b2d9",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/lookdown_popup.html",
+   "slug": "lookdown_popup_html",
+   "urls": [
+    "/lookdown_popup.html"
+   ],
+   "captures": 5,
+   "versions": [
+    {
+     "ts": "20020503111702",
+     "rel": "history/lookdown_popup_html/20020503111702.html",
+     "url": "/lookdown_popup.html",
+     "original": "http://www.simcoaster.com:80/lookdown_popup.html",
+     "wayback": "https://web.archive.org/web/20020503111702id_/http://www.simcoaster.com:80/lookdown_popup.html",
+     "capture": "20020503111702/www.simcoaster.com/lookdown_popup.html",
+     "sha256": "38cdc05d9d36a8a67918515b5a17bd4044089873bc43b55551f825c80f7e4fab",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/main.html",
+   "slug": "main_html",
+   "urls": [
+    "/main.html"
+   ],
+   "captures": 243,
+   "versions": [
+    {
+     "ts": "20010302002556",
+     "rel": "history/main_html/20010302002556.html",
+     "url": "/main.html",
+     "original": "http://simcoaster.ea.com:80/main.html",
+     "wayback": "https://web.archive.org/web/20010302002556id_/http://simcoaster.ea.com:80/main.html",
+     "capture": "20010302002556/simcoaster.ea.com/main.html",
+     "sha256": "f3b63e8779cda1a34af3032db8f0353e19b42d9571c02d9743d87432a75c7986",
+     "text_changed": true
+    },
+    {
+     "ts": "20010405173922",
+     "rel": "history/main_html/20010405173922.html",
+     "url": "/main.html",
+     "original": "http://www.simcoaster.com:80/main.html",
+     "wayback": "https://web.archive.org/web/20010405173922id_/http://www.simcoaster.com:80/main.html",
+     "capture": "20010405173922/www.simcoaster.com/main.html",
+     "sha256": "5043fd5d367bae7f2e121a56f955a049b1d8ffd8c5e5258f63b29747bf53e7c6",
+     "text_changed": true
+    },
+    {
+     "ts": "20020802012226",
+     "rel": "history/main_html/20020802012226.html",
+     "url": "/main.html",
+     "original": "http://www.simcoaster.com:80/main.html",
+     "wayback": "https://web.archive.org/web/20020802012226id_/http://www.simcoaster.com:80/main.html",
+     "capture": "20020802012226/www.simcoaster.com/main.html",
+     "sha256": "a8cc982080d1c0efb10473f14b1f163beb1bb8c03df89dde13f731812789273b",
+     "text_changed": true
+    },
+    {
+     "ts": "20031203214657",
+     "rel": "history/main_html/20031203214657.html",
+     "url": "/main.html",
+     "original": "http://simcoaster.ea.com:80/main.html",
+     "wayback": "https://web.archive.org/web/20031203214657id_/http://simcoaster.ea.com:80/main.html",
+     "capture": "20031203214657/simcoaster.ea.com/main.html",
+     "sha256": "4e3f32b85752efc815de56d7b09f1acf8e21b929d7ec98aef00f0feb092c277f",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/parkview_popup.html",
+   "slug": "parkview_popup_html",
+   "urls": [
+    "/parkview_popup.html"
+   ],
+   "captures": 25,
+   "versions": [
+    {
+     "ts": "20010302165257",
+     "rel": "history/parkview_popup_html/20010302165257.html",
+     "url": "/parkview_popup.html",
+     "original": "http://www.simcoaster.com:80/parkview_popup.html",
+     "wayback": "https://web.archive.org/web/20010302165257id_/http://www.simcoaster.com:80/parkview_popup.html",
+     "capture": "20010302165257/www.simcoaster.com/parkview_popup.html",
+     "sha256": "40447ae3fd2a693855d4e9fb776add7ad570f9ea2e137f80b8162171e9c0414d",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/penguin.html",
+   "slug": "penguin_html",
+   "urls": [
+    "/penguin.html"
+   ],
+   "captures": 40,
+   "versions": [
+    {
+     "ts": "20010220171307",
+     "rel": "history/penguin_html/20010220171307.html",
+     "url": "/penguin.html",
+     "original": "http://www.simcoaster.ea.com:80/penguin.html",
+     "wayback": "https://web.archive.org/web/20010220171307id_/http://www.simcoaster.ea.com:80/penguin.html",
+     "capture": "20010220171307/www.simcoaster.ea.com/penguin.html",
+     "sha256": "3527223ff9fbdb74e8134a54d89c919ad10add26eb1bda3281023cddb040d43c",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/roundup.html",
+   "slug": "roundup_html",
+   "urls": [
+    "/roundup.html"
+   ],
+   "captures": 44,
+   "versions": [
+    {
+     "ts": "20010223194242",
+     "rel": "history/roundup_html/20010223194242.html",
+     "url": "/roundup.html",
+     "original": "http://www.simcoaster.com:80/roundup.html",
+     "wayback": "https://web.archive.org/web/20010223194242id_/http://www.simcoaster.com:80/roundup.html",
+     "capture": "20010223194242/www.simcoaster.com/roundup.html",
+     "sha256": "31f74a9de9a48414a4de2c72f6736d52e28085c13e80e0b08454a95c7e87c590",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/s_world_popup.html",
+   "slug": "s_world_popup_html",
+   "urls": [
+    "/s_world_popup.html"
+   ],
+   "captures": 18,
+   "versions": [
+    {
+     "ts": "20010220174919",
+     "rel": "history/s_world_popup_html/20010220174919.html",
+     "url": "/s_world_popup.html",
+     "original": "http://www.simcoaster.ea.com:80/s_world_popup.html",
+     "wayback": "https://web.archive.org/web/20010220174919id_/http://www.simcoaster.ea.com:80/s_world_popup.html",
+     "capture": "20010220174919/www.simcoaster.ea.com/s_world_popup.html",
+     "sha256": "0ceba6cf983b6f9fafc9f4033b74a7a49c03888942190d0f9bafeaf98ec7e7bf",
+     "text_changed": true
+    }
+   ]
+  },
+  {
+   "page": "/sorry.html",
+   "slug": "sorry_html",
+   "urls": [
+    "/sorry.html"
+   ],
+   "captures": 53,
+   "versions": [
+    {
+     "ts": "20021210225415",
+     "rel": "history/sorry_html/20021210225415.html",
+     "url": "/sorry.html",
+     "original": "http://www.simcoaster.ea.com:80/sorry.html",
+     "wayback": "https://web.archive.org/web/20021210225415id_/http://www.simcoaster.ea.com:80/sorry.html",
+     "capture": "20021210225415/www.simcoaster.ea.com/sorry.html",
+     "sha256": "236cf063889c3f3d4a7adfeffb2c901370bc5ef47c1e2c37e3810fc47ac73f14",
+     "text_changed": true
+    }
+   ]
+  }
+ ]
+}

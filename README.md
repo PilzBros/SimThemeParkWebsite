@@ -15,6 +15,7 @@ Electronic Arts published these games. Bullfrog Productions developed them. Elec
 - The PAGE HISTORY bar below the archive notice gives each distinct older capture of a page.
 - The pages keep their original addresses.
 - Flash files play with Ruffle, an open-source Flash player.
+- The start page of `simcoaster` is an entry page that we wrote, because the intro and home pages of SimCoaster are lost. It links to each recovered page.
 - The `MISSING.md` file of each site lists the content that we could not recover.
 
 ## Repo layout

@@ -1,0 +1,86 @@
+{
+ "generator": "WaybackSiteKit place",
+ "note": "Files in static/ that the place tool wrote: original address, capture time and SHA-256. 'queries' maps a page and its query string to a file. 'history_files' maps the files of old versions.",
+ "files": {
+  "/images/3worlds.gif": {
+   "original": "http://www.simcoaster.com:80/images/3worlds.gif",
+   "ts": "20040128035236",
+   "sha256": "298e1570f355e0506f61f14b1fbe17257f23a8f3319923ba67da19954dfd6068",
+   "wayback": "https://web.archive.org/web/20040128035236id_/http://www.simcoaster.com:80/images/3worlds.gif"
+  },
+  "/images/chalet_popup.gif": {
+   "original": "http://simcoaster.ea.com:80/images/chalet_popup.gif",
+   "ts": "20020701095127",
+   "sha256": "eee3f8d5b306c4de3d1df1afe069820fba3349347e66a05aaa06038102176c9a",
+   "wayback": "https://web.archive.org/web/20020701095127id_/http://simcoaster.ea.com:80/images/chalet_popup.gif"
+  },
+  "/images/eicon.jpg": {
+   "original": "http://simcoaster.ea.com:80/images/eicon.jpg",
+   "ts": "20021121022444",
+   "sha256": "5a702fdbdfca95343a82ca4f303dabf3c3ff14749b4694aa3e0c85a8a44d7949",
+   "wayback": "https://web.archive.org/web/20021121022444id_/http://simcoaster.ea.com:80/images/eicon.jpg"
+  },
+  "/images/eover.jpg": {
+   "original": "http://simcoaster.ea.com:80/images/eover.jpg",
+   "ts": "20021211041412",
+   "sha256": "224f3b878daf9a9d943a80ac97a9ff527a7a14bd33873fc9778b45e899b9ea9d",
+   "wayback": "https://web.archive.org/web/20021211041412id_/http://simcoaster.ea.com:80/images/eover.jpg"
+  },
+  "/images/games/BBB.swf": {
+   "original": "http://www.simcoaster.com:80/images/games/BBB.swf",
+   "ts": "20040613005601",
+   "sha256": "0d3535be7a9ac08e79161212745c376b2546d49f958bcbbd14e894478a3398e9",
+   "wayback": "https://web.archive.org/web/20040613005601id_/http://www.simcoaster.com:80/images/games/BBB.swf"
+  },
+  "/images/games/PPP_3.swf": {
+   "original": "http://www.simcoaster.com:80/images/games/PPP_3.swf",
+   "ts": "20031104220837",
+   "sha256": "177b5d7df06ce4b4281c28cb6a45702f4738a505df2b9dd13cb8bf2daffc4cb5",
+   "wayback": "https://web.archive.org/web/20031104220837id_/http://www.simcoaster.com:80/images/games/PPP_3.swf"
+  },
+  "/images/games/RRR.swf": {
+   "original": "http://simcoaster.ea.com:80/images/games/RRR.swf",
+   "ts": "20040525005128",
+   "sha256": "33edd6f5b2453a3f5278d93294438d9493a21a0614eb8c168c74f679ff2dd862",
+   "wayback": "https://web.archive.org/web/20040525005128id_/http://simcoaster.ea.com:80/images/games/RRR.swf"
+  },
+  "/images/lookdown2_popup.gif": {
+   "original": "http://simcoaster.ea.com:80/images/lookdown2_popup.gif",
+   "ts": "20020701103134",
+   "sha256": "d3394fd08df246814d411b8db90f4ee5e5f834fe4e419ae26708245df09074eb",
+   "wayback": "https://web.archive.org/web/20020701103134id_/http://simcoaster.ea.com:80/images/lookdown2_popup.gif"
+  },
+  "/images/lookdown_popup.gif": {
+   "original": "http://simcoaster.ea.com:80/images/lookdown_popup.gif",
+   "ts": "20020701111146",
+   "sha256": "a1e1cc5f9c5d247cf6cb3d7746e7012b788514123aa3e04011dcef4516b2ee8f",
+   "wayback": "https://web.archive.org/web/20020701111146id_/http://simcoaster.ea.com:80/images/lookdown_popup.gif"
+  },
+  "/images/parkview_popup.gif": {
+   "original": "http://simcoaster.ea.com/images/parkview_popup.gif",
+   "ts": "20070613040752",
+   "sha256": "a0c66043bd21b8644ba347960049d89125b2147d476db0e06f7ee7b114fc67f0",
+   "wayback": "https://web.archive.org/web/20070613040752id_/http://simcoaster.ea.com/images/parkview_popup.gif"
+  },
+  "/images/priv.gif": {
+   "original": "http://www.simcoaster.com:80/images/priv.gif",
+   "ts": "20010607064838",
+   "sha256": "0e0378ea5d4608fe58c381509ce79b1dba33239254e7aed51558f2e1ab2971e0",
+   "wayback": "https://web.archive.org/web/20010607064838id_/http://www.simcoaster.com:80/images/priv.gif"
+  },
+  "/images/simcoaster.swf": {
+   "original": "http://simcoaster.ea.com:80/images/simcoaster.swf",
+   "ts": "20040707194432",
+   "sha256": "a868e5417173c59c771446bb30beb8011f94987f46a89bbd5ef031d857dffe8b",
+   "wayback": "https://web.archive.org/web/20040707194432id_/http://simcoaster.ea.com:80/images/simcoaster.swf"
+  },
+  "/images/sorry.gif": {
+   "original": "http://simcoaster.ea.com:80/images/sorry.gif",
+   "ts": "20021211041858",
+   "sha256": "605c127aaf8f30860458e623963dd3366c2b1dc8379840f0abe83b0e2d29ea7a",
+   "wayback": "https://web.archive.org/web/20021211041858id_/http://simcoaster.ea.com:80/images/sorry.gif"
+  }
+ },
+ "queries": {},
+ "history_files": {}
+}

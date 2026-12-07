@@ -1,0 +1,135 @@
+# Settings of the site "simcoaster" for the WaybackSiteKit build.
+# The kit README tells what each value does. Text that we write here
+# (banner, descriptions) must obey ASD-STE100 (see the kit STE-CHECKLIST.md).
+
+[site]
+id = "simcoaster"
+name = "SimCoaster Archive"               # site name for search engines
+game = "SimCoaster"                       # game name in the banner and the JSON-LD
+host = "simcoaster.pilzbros.com"                       # our host
+original_hosts = ["simcoaster.ea.com", "simcoaster.com"]   # mirrors of one site
+language = "en"
+hugo = true                           # false: copy static/ only, no Hugo
+moved_hosts = []
+case_insensitive = false              # true: the old server ignored the case of paths (IIS); use lowercase paths
+ignore_query = []                     # query parameters that do not change the page, for example ["sid"]
+origin = ""                           # for Wayback links, for example "http://www.microsoft.com" (default: http://www.<first original host>)
+
+[official]
+# The time when the site was official. Captures outside these dates are not
+# used as page versions (for example parked or spam pages after the domain lapsed).
+start = "2001-02-01"
+end = "2003-12-31"
+
+[paths]
+versions = "versions.json"
+captures = "captures"
+known_missing = "known_missing.txt"
+public = "public"
+
+[rights]
+holder = "Electronic Arts Inc."
+companies = ["Electronic Arts", "Bullfrog Productions"]   # companies that do not host or endorse the site
+wayback = "https://web.archive.org/web/2001/http://www.simcoaster.com/"
+[theme]
+# Colours of the old site: blue page (#336699), white text, Verdana.
+header_bg = "#1D3F66"
+header_fg = "#FFFFFF"
+body_bg = "#336699"
+body_fg = "#FFFFFF"
+link = "#FFE27A"
+accent = "#FFCC33"                    # older-version state and year titles
+old_bg = "#5A3D1A"                    # background of the bar on an older version
+strong = "#FFCC33"                    # bold text of the bar on the blue page
+muted = "#CFE0F2"                     # grey notes of the versions menu, light on the blue page
+off_bg = "#4A7AAA"
+off_border = "#6E96C0"
+hover_bg = "#24507F"
+rule = "#6E96C0"
+cur_tag = "#CFE0F2"
+highlight = "#FFCC33"
+font = "Verdana,Arial,Helvetica,sans-serif"
+font_size = "8pt"
+width = "780px"
+[banner]
+label = "UNOFFICIAL ARCHIVE &mdash; NOT AN ELECTRONIC ARTS OR BULLFROG WEBSITE"
+era = "2001 to 2003"
+text = ""                             # empty = the kit text
+[seo]
+site_name = "SimCoaster Archive"
+title_suffix = " | SimCoaster Archive"
+image = "/share.png"                  # made from the Flash main page
+home_description = "An unofficial archive of simcoaster.com, the official SimCoaster website from 2001 to 2003, rebuilt from Internet Archive captures."
+default_description = "A page from the official SimCoaster website from 2001 to 2003, rebuilt from Internet Archive captures."
+noindex = ["404.html"]
+
+[seo.game]
+name = "SimCoaster"
+platform = "PC"
+date_published = "2001"
+developer = "Bullfrog Productions"
+publisher = "Electronic Arts"
+
+# [[seo.descriptions]]                # first match gives the description
+# prefix = "news/"
+# text = "News page from the SimCoaster website, from the Internet Archive."
+
+# [[seo.languages]]                   # hreflang between language folders
+# prefix = ""
+# lang = "en"
+# default = true
+
+[versions]
+max_versions = 50
+volatile = []                         # regex of text that changes on each visit (session codes)
+# "sim coaster sniffer" is the start page "/". It has no content: a script sends
+# the browser to main.html or sorry.html at once. Its version check reads Flash
+# 32 as Flash 2, thus a browser with Ruffle always gets sorry.html. Our entry
+# page (layouts/index.html) is at "/" in its place.
+not_real_titles = ["EA.com System Error", "Index of /", "sim coaster sniffer"]
+not_real_text = ["te st ing", "sniffer te ing"]   # hidden spam links that someone put into the pages in September and October 2003
+min_text_chars = 0                    # the pages are Flash movies and pop-ups with almost no HTML text
+redirects_are_pages = true             # false: a page that only redirects at once (refresh of 0 seconds) is not a version
+exclude = []                          # path prefixes with no history (forums)
+index_to_dir = "if-page"              # "always": dir/index.html and dir/default.asp are the page dir/, also when dir/ has no capture
+
+[placeholders]
+enabled = true                        # five screenshot pictures of the pop-ups were not archived
+flash = false                         # the lost pop-up movies are loaded by the main movie, not by <embed>
+fill = ""                             # default: [theme] body_bg
+border = ""                           # default: [theme] accent
+text = ""                             # default: [theme] body_fg
+
+[flash]
+ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
+
+[localize]
+wayback_hosts = ["images.ea.com"]      # the privacy logo in the footer of main.html
+
+[crosslinks]
+enabled = true
+
+[contents]
+# The old menu was in the Flash movie, and the intro and home pages are lost.
+# Thus, the contents page gives a link to each recovered page.
+enabled = true
+path = "/contents/"
+banner_link = true
+sections = []
+labels = { "/main.html" = "Main page (Flash)", "/sorry.html" = "Page for visitors without Flash", "/bumper.html" = "Game: Bumper Boats (Flash)", "/penguin.html" = "Game: Penguin Shooter (Flash)", "/roundup.html" = "Game: Rollercoaster Roundup (Flash)", "/ice_ride_movie.html" = "Movie: ice ride (QuickTime)", "/design_kit_movie.html" = "Movie: coaster design kit (QuickTime)", "/chalet_popup.html" = "Screenshot: chalet", "/dizzy_popup.html" = "Screenshot: dizzy ride", "/genie_popup.html" = "Screenshot: genie ride", "/hypno_popup.html" = "Screenshot: hypno clock", "/iceride_popup.html" = "Screenshot: ice ride", "/inpark_popup.html" = "Screenshot: in the park", "/lookdown_popup.html" = "Screenshot: look down from a coaster", "/lookdown2_popup.html" = "Screenshot: look down from a coaster, 2", "/parkview_popup.html" = "Screenshot: park view", "/s_world_popup.html" = "Screenshot: the three worlds" }
+
+[checks]
+max_files = 19000
+issue_ref_patterns = []
+
+[gaps]
+dynamic = ["/cgi-bin/", "/servlet/", "/servlets/"]   # path parts of server programs (forms, chat, search)
+
+[substitute]
+hosts = []                            # no sister site has the same files (see MISSING.md)
+note = ""
+
+[download]
+scope = ["simcoaster.ea.com", "simcoaster.com"]
+match_type = "domain"
+exclude = []                          # regex of original URLs to skip

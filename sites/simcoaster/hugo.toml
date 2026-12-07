@@ -1,0 +1,5 @@
+# Hugo settings. The kit build sets baseURL from site.toml.
+baseURL = "https://simcoaster.pilzbros.com/"
+languageCode = "en-us"
+title = "SimCoaster Archive"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
