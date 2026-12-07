@@ -1,3 +1,57 @@
 # Links that the link check accepts as known gaps. Each line is a URL
 # substring, or "SOURCE_PREFIX -> URL_SUBSTRING". Add only real, checked
 # losses, and write the reason for each one in MISSING.md.
+
+# gaps:start (the gaps tool writes this block; do not edit it)
+path: maindut/html_frame.htm
+path: mainger/main.htm
+path: mainspa/html_frame.htm
+path: mainswe/html_frame.htm
+path: mainus/news.asp
+path: ps2redirect.asp
+path: redirect.asp
+path: simtpredirect.asp
+path: tpw/ea_extras/polls/tpwgeneral/castvotes.asp
+path: tpw/eu/spain/generic/games_toys/content/dcr/jload.dcr
+path: tpw/eu/spain/generic/games_toys/content/dcr/kangol.dcr
+path: tpw/eu/spain/generic/games_toys/content/g-gnome.htm
+path: tpw/eu/spain/generic/games_toys/content/g-merlin.htm
+path: tpw/eu/uk/generic/support_faqs/faqs_frame_set.htm
+path: tpw/gameregister/reg/setpreferredlanguagecookie.asp
+path: tpw/gameregister/select.html
+path: tpw/gameregister/startmytpsearch.html
+path: tpw/gameregister/starttopparks.html
+path: tpw/gameregister/uk/register/registervalidate.asp
+path: tpw/gameregister/us/modifications/logonpwdhelp.asp
+path: tpw/gameregister/us/modifications/logonvalidate.asp
+path: tpw/gameregister/us/modifications/personaldetailsvalidate.asp
+path: tpw/gameregister/us/mythemepark/playersearchresults.asp
+path: tpw/gameregister/us/register/registervalidate.asp
+path: tpw/us/uk/generic/downloads/halloween_saver.zip
+path: tpw/us/uk/generic/downloads/living_halloween_ss.zip
+path: tpw/us/uk/generic/downloads/living_lost_ss.zip
+path: tpw/us/uk/generic/downloads/lost.zip
+path: tpw/us/uk/generic/downloads/themespacezone.zip
+path: tpw/us/uk/generic/downloads/trailer_ss.zip
+path: tpw/us/uk/generic/halloween/gallery/large_with_button/12_lg_button.htm
+path: tpw/us/uk/generic/halloween/gallery/large_with_button/15_lg_button.htm
+path: tpw/us/uk/generic/halloween/gallery/large_with_button/4_lg_button.htm
+path: tpw/us/uk/generic/halloween/gallery/large_with_button/6_lg_button.htm
+path: tpw/us/uk/generic/halloween/gallery/large_with_button/8_lg_button.htm
+path: tpw/us/uk/generic/halloween/gallery/thumbnails/thumbnails.htm
+path: tpw/us/uk/generic/lost_kingdom/gallery/large_with_button/10_lg_button.htm
+path: tpw/us/uk/generic/lost_kingdom/gallery/large_with_button/13_lg_button.htm
+path: tpw/us/uk/generic/lost_kingdom/gallery/large_with_button/14_lg_button.htm
+path: tpw/us/uk/generic/lost_kingdom/gallery/large_with_button/1_lg_button.htm
+path: tpw/us/uk/generic/lost_kingdom/gallery/large_with_button/20_lg_button.htm
+path: tpw/us/uk/generic/lost_kingdom/gallery/large_with_button/3_lg_button.htm
+path: tpw/us/uk/generic/space_zone/gallery/large_with_button/4_lg_button.htm
+path: tpw/us/uk/generic/space_zone/gallery/large_with_button/7_lg_button.htm
+path: tpw/us/uk/generic/space_zone/gallery/thumbnails/thumbnails.htm
+path: tpw/us/uk/generic/wonder_land/gallery/large_with_button/10_lg_button.htm
+path: tpw/us/uk/generic/wonder_land/gallery/large_with_button/13_lg_button.htm
+path: tpw/us/uk/generic/wonder_land/gallery/large_with_button/16_lg_button.htm
+path: tpw/us/uk/generic/wonder_land/gallery/large_with_button/7_lg_button.htm
+path: tpw/us/uk/generic/wonder_land/gallery/thumbnails/thumbnails.htm
+path: tpwredirect.asp
+# gaps:end

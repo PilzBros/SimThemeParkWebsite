@@ -1,0 +1,1267 @@
+{
+ "generator": "WaybackSiteKit place",
+ "note": "Files in static/ that the place tool wrote: original address, capture time and SHA-256. 'queries' maps a page and its query string to a file. 'history_files' maps the files of old versions.",
+ "files": {
+  "/common/copyright_br.js": {
+   "original": "http://www.simthemepark.com:80/Common/copyright_br.js",
+   "ts": "20020916185605",
+   "sha256": "db8ceefff76f6f89c6c8d6ee037dc87a0a2dad39a000ca20cdabd88329e606bc",
+   "wayback": "https://web.archive.org/web/20020916185605id_/http://www.simthemepark.com:80/Common/copyright_br.js"
+  },
+  "/common/copyright_uk.js": {
+   "original": "http://www.themeparkworld.com:80/Common/copyright_uk.js",
+   "ts": "20020814225208",
+   "sha256": "085b254772cf98ea17ddb117219d334babc077565035aa9dc1a44ec839040c4c",
+   "wayback": "https://web.archive.org/web/20020814225208id_/http://www.themeparkworld.com:80/Common/copyright_uk.js",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/common/copyright_uk.js"
+  },
+  "/common/esrb.js": {
+   "original": "http://www.simthemepark.com:80/Common/ESRB.js",
+   "ts": "20021002133906",
+   "sha256": "410874f0261be022c2514b555606d76427f76e75f9295a499fe8c6843fc79bde",
+   "wayback": "https://web.archive.org/web/20021002133906id_/http://www.simthemepark.com:80/Common/ESRB.js"
+  },
+  "/images/chooseadvise.gif": {
+   "original": "http://www.simthemepark.com:80/images/chooseadvise.gif",
+   "ts": "20000816000235",
+   "sha256": "bc4bc110977dfadb26b170cafe361c3caf302971ea2fc98935364c67aa71073c",
+   "wayback": "https://web.archive.org/web/20000816000235id_/http://www.simthemepark.com:80/images/chooseadvise.gif"
+  },
+  "/images/indiff.gif": {
+   "original": "http://www.simthemepark.com:80/images/indiff.gif",
+   "ts": "20000816000244",
+   "sha256": "068fb396c7d81078f5ecb34d4848489c38eaa212ed1445eeb3d38e78f0b12a27",
+   "wayback": "https://web.archive.org/web/20000816000244id_/http://www.simthemepark.com:80/images/indiff.gif"
+  },
+  "/images/roller1.jpg": {
+   "original": "http://www.simthemepark.com:80/images/roller1.jpg",
+   "ts": "20000816000221",
+   "sha256": "9c9dc7c6af529ba04128f8bc3e45cba8b173ee807a39ef4339a462b36cb79339",
+   "wayback": "https://web.archive.org/web/20000816000221id_/http://www.simthemepark.com:80/images/roller1.jpg"
+  },
+  "/images/roller2.jpg": {
+   "original": "http://www.simthemepark.com:80/images/roller2.jpg",
+   "ts": "20000816000227",
+   "sha256": "7aef82d0f720e7761fefa00882139d35facb7af297f7d1a344ecabbb8d809e7f",
+   "wayback": "https://web.archive.org/web/20000816000227id_/http://www.simthemepark.com:80/images/roller2.jpg"
+  },
+  "/images/stplogo.gif": {
+   "original": "http://www.simthemepark.com:80/images/stplogo.gif",
+   "ts": "20000816000216",
+   "sha256": "c193e05f6b1a48fcc31f5f9acea7c2b1db484761f9d824945a3d20e9dc0f0fab",
+   "wayback": "https://web.archive.org/web/20000816000216id_/http://www.simthemepark.com:80/images/stplogo.gif"
+  },
+  "/images/tpwlogo.gif": {
+   "original": "http://www.simthemepark.com:80/images/tpwlogo.gif",
+   "ts": "20000816000211",
+   "sha256": "2b6c1036787b3561b5afe890c40ec2c76c702a9dd32730b77b09963cddf85270",
+   "wayback": "https://web.archive.org/web/20000816000211id_/http://www.simthemepark.com:80/images/tpwlogo.gif"
+  },
+  "/img/jump.but.or.back.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.but.or.back.gif",
+   "ts": "20000517034206",
+   "sha256": "8d80eac6d8d4ca6658315b6271483b8fde29e54c3017fda0977d2edcf74b0e85",
+   "wayback": "https://web.archive.org/web/20000517034206id_/http://www.simthemepark.com:80/img/jump.but.or.back.gif"
+  },
+  "/img/jump.but.or.for.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.but.or.for.gif",
+   "ts": "20000517010352",
+   "sha256": "5c8502593a772a4919bb8b478d399befd6a48691fe3ea9a998cd3c8cb9df705c",
+   "wayback": "https://web.archive.org/web/20000517010352id_/http://www.simthemepark.com:80/img/jump.but.or.for.gif"
+  },
+  "/img/jump.but.red.for.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.but.red.for.gif",
+   "ts": "20000516211105",
+   "sha256": "b2b94ac991ac78f844edb97ef6e7fa52252b2c192392600642c24c0b71fdecb2",
+   "wayback": "https://web.archive.org/web/20000516211105id_/http://www.simthemepark.com:80/img/jump.but.red.for.gif"
+  },
+  "/img/jump.count.1.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.count.1.gif",
+   "ts": "20000517022716",
+   "sha256": "1d838161dfb16105fbd19602c4bd015059fc7d735d78d769c3b4eab0eed54595",
+   "wayback": "https://web.archive.org/web/20000517022716id_/http://www.simthemepark.com:80/img/jump.count.1.gif"
+  },
+  "/img/jump.count.4.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.count.4.gif",
+   "ts": "20000517113302",
+   "sha256": "c057a4810bb195194f9e5885013e6ebd018b9e5d5d19910a98a9d0639009a412",
+   "wayback": "https://web.archive.org/web/20000517113302id_/http://www.simthemepark.com:80/img/jump.count.4.gif"
+  },
+  "/img/jump.home.box.jpg": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.box.jpg",
+   "ts": "20000516050416",
+   "sha256": "cd1054abed1356ca86f17e6c65eb2665b47980673249bdcbcba8dfa3a91283e7",
+   "wayback": "https://web.archive.org/web/20000516050416id_/http://www.simthemepark.com:80/img/jump.home.box.jpg"
+  },
+  "/img/jump.home.coming.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.coming.gif",
+   "ts": "20000516085914",
+   "sha256": "02446d9697d9fa811836185d02c8df3a8f2a47ef6a1e939f9dae4944738588cb",
+   "wayback": "https://web.archive.org/web/20000516085914id_/http://www.simthemepark.com:80/img/jump.home.coming.gif"
+  },
+  "/img/jump.home.logo.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.logo.gif",
+   "ts": "20000517003724",
+   "sha256": "72dbef12b01965f86ebe24abf549937022af0a7ac4eb1c26e0b4cf87dcbc2a80",
+   "wayback": "https://web.archive.org/web/20000517003724id_/http://www.simthemepark.com:80/img/jump.home.logo.gif"
+  },
+  "/img/jump.home.pic1.jpg": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.pic1.jpg",
+   "ts": "20000516154456",
+   "sha256": "a816e48e59a31929a94cc5fc7ae7abaac4cf48913b2d400b3abdceb401199912",
+   "wayback": "https://web.archive.org/web/20000516154456id_/http://www.simthemepark.com:80/img/jump.home.pic1.jpg"
+  },
+  "/img/jump.home.pic2.jpg": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.pic2.jpg",
+   "ts": "20000516221654",
+   "sha256": "b075c66866f218f15d0882d23bcde38e1a2b4c55c5b2c64585c8ff1965017a00",
+   "wayback": "https://web.archive.org/web/20000516221654id_/http://www.simthemepark.com:80/img/jump.home.pic2.jpg"
+  },
+  "/img/jump.home.pic3.jpg": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.pic3.jpg",
+   "ts": "20000516170905",
+   "sha256": "5b498023ee587bf69cb695f2c9cc0321e41ccc9a22672829909bd802de82c1b1",
+   "wayback": "https://web.archive.org/web/20000516170905id_/http://www.simthemepark.com:80/img/jump.home.pic3.jpg"
+  },
+  "/img/jump.home.rating.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.rating.gif",
+   "ts": "20000516080540",
+   "sha256": "4009739f4dc47cddbdaf8b7f45f4878598815790ee9060bb77138694a1a8a4a9",
+   "wayback": "https://web.archive.org/web/20000516080540id_/http://www.simthemepark.com:80/img/jump.home.rating.gif"
+  },
+  "/img/jump.home.txt.a.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.txt.a.gif",
+   "ts": "20000516155600",
+   "sha256": "ed8262e13fea02e16f22d77f14e05738f2f26c42421313083ac469a00816a14d",
+   "wayback": "https://web.archive.org/web/20000516155600id_/http://www.simthemepark.com:80/img/jump.home.txt.a.gif"
+  },
+  "/img/jump.home.txt.b.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.txt.b.gif",
+   "ts": "20000516071625",
+   "sha256": "d83aa418f55bd97ea21f30ce244f5256a25fe8b1144984cc23c3bd313049ac0c",
+   "wayback": "https://web.archive.org/web/20000516071625id_/http://www.simthemepark.com:80/img/jump.home.txt.b.gif"
+  },
+  "/img/jump.home.web.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.home.web.gif",
+   "ts": "20000517143311",
+   "sha256": "fa18ad5a820c4d06cbc26cc9c057c140175d6125747006a497f219447bfa99e5",
+   "wayback": "https://web.archive.org/web/20000517143311id_/http://www.simthemepark.com:80/img/jump.home.web.gif"
+  },
+  "/img/jump.pic.1a.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.pic.1a.gif",
+   "ts": "20000517035546",
+   "sha256": "2f5b847fc7290fdbdc1ddb34fb218bf2c749c0bfe6375ad5bed0fc86cc24f38f",
+   "wayback": "https://web.archive.org/web/20000517035546id_/http://www.simthemepark.com:80/img/jump.pic.1a.gif"
+  },
+  "/img/jump.pic.1b.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.pic.1b.gif",
+   "ts": "20000516122512",
+   "sha256": "dbc84fc17f4ccb01d923e04a3c719450088ad6214aa41d111b99d5b22ef8d686",
+   "wayback": "https://web.archive.org/web/20000516122512id_/http://www.simthemepark.com:80/img/jump.pic.1b.gif"
+  },
+  "/img/jump.pic.4a.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.pic.4a.gif",
+   "ts": "20000516161130",
+   "sha256": "de9614fb024ac158d2ecdd2e2e80109f665c723ca91fa4ce1a90e38293aa0ae4",
+   "wayback": "https://web.archive.org/web/20000516161130id_/http://www.simthemepark.com:80/img/jump.pic.4a.gif"
+  },
+  "/img/jump.pic.4b.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.pic.4b.gif",
+   "ts": "20000517075017",
+   "sha256": "6a0a9b70b415a7747a2e40572b70a428c4a8a648883c572c323a00787e43ea4a",
+   "wayback": "https://web.archive.org/web/20000517075017id_/http://www.simthemepark.com:80/img/jump.pic.4b.gif"
+  },
+  "/img/jump.smtxt.1.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.smtxt.1.gif",
+   "ts": "20000516060550",
+   "sha256": "ebc425c0c1b7b6c5ae16b8eb7767f081bbb3083cb8d8204b1e400ef7a66e0f45",
+   "wayback": "https://web.archive.org/web/20000516060550id_/http://www.simthemepark.com:80/img/jump.smtxt.1.gif"
+  },
+  "/img/jump.smtxt.4.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.smtxt.4.gif",
+   "ts": "20000517152004",
+   "sha256": "457702fea9805a06e40518c41237f31d54db5bea09ec253868bad5961ce89dbc",
+   "wayback": "https://web.archive.org/web/20000517152004id_/http://www.simthemepark.com:80/img/jump.smtxt.4.gif"
+  },
+  "/img/jump.tour.txt.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.tour.txt.gif",
+   "ts": "20000516122107",
+   "sha256": "f0b182e77ff51364353510aaf1a1b2eb008de97bb9b12ea7324ab7263a8cb054",
+   "wayback": "https://web.archive.org/web/20000516122107id_/http://www.simthemepark.com:80/img/jump.tour.txt.gif"
+  },
+  "/img/jump.txt.1.a.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.txt.1.a.gif",
+   "ts": "20000516120557",
+   "sha256": "397d66c0d5254f814d099a75a3fced089f5f711aabbd3704ebe2874608a3b358",
+   "wayback": "https://web.archive.org/web/20000516120557id_/http://www.simthemepark.com:80/img/jump.txt.1.a.gif"
+  },
+  "/img/jump.txt.1.b.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.txt.1.b.gif",
+   "ts": "20000516192959",
+   "sha256": "6bf2e68c15ac5cc45cadffc4d3dbea0d5cfef2d8f8458ba5f91ff4db48eb16f5",
+   "wayback": "https://web.archive.org/web/20000516192959id_/http://www.simthemepark.com:80/img/jump.txt.1.b.gif"
+  },
+  "/img/jump.txt.4.a.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.txt.4.a.gif",
+   "ts": "20000517032624",
+   "sha256": "fb011d204e1378027593f7fa3162146c0bca7a7a06d33e3fc836b0f9a0a0d85d",
+   "wayback": "https://web.archive.org/web/20000517032624id_/http://www.simthemepark.com:80/img/jump.txt.4.a.gif"
+  },
+  "/img/jump.txt.4.b.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.txt.4.b.gif",
+   "ts": "20000516072353",
+   "sha256": "dfb5369fac082b874df0da4d10b0573cad0078a334d8b4c81e3baad2593ab464",
+   "wayback": "https://web.archive.org/web/20000516072353id_/http://www.simthemepark.com:80/img/jump.txt.4.b.gif"
+  },
+  "/img/jump.txt.4.c.gif": {
+   "original": "http://www.simthemepark.com:80/img/jump.txt.4.c.gif",
+   "ts": "20000517152622",
+   "sha256": "c1d84ab5ad0f966aba3d40f4ab1322b9dc984f3c969659964fdb7d308f9c6c26",
+   "wayback": "https://web.archive.org/web/20000517152622id_/http://www.simthemepark.com:80/img/jump.txt.4.c.gif"
+  },
+  "/img/logoo.gif": {
+   "original": "http://www.simthemepark.com:80/img/logoo.gif",
+   "ts": "20000517071749",
+   "sha256": "8475a7943b3b759306c2cb51715fc2903c5273ed0f2b29bd9087b21d8a7fd432",
+   "wayback": "https://web.archive.org/web/20000517071749id_/http://www.simthemepark.com:80/img/logoo.gif"
+  },
+  "/img/stplogo.gif": {
+   "original": "http://www.simthemepark.com:80/img/stplogo.gif",
+   "ts": "20000516134338",
+   "sha256": "c67cfe2ba1c0389ddc4a39f4e9ef548ef493a9f08904566fc3763b1860cf1577",
+   "wayback": "https://web.archive.org/web/20000516134338id_/http://www.simthemepark.com:80/img/stplogo.gif"
+  },
+  "/img/www.address.gif": {
+   "original": "http://www.simthemepark.com:80/img/www.address.gif",
+   "ts": "20000517150224",
+   "sha256": "2d82f4d9deea6557341a9c19aec18ad4fc3348e0ba7ef46e7a100b80db764c57",
+   "wayback": "https://web.archive.org/web/20000517150224id_/http://www.simthemepark.com:80/img/www.address.gif"
+  },
+  "/main/botcenter.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/botcenter.jpg",
+   "ts": "20001017130500",
+   "sha256": "c63c2ffcbcea218511f72270120b3fbf506eae461986d3bfde99e3f03ee14bf7",
+   "wayback": "https://web.archive.org/web/20001017130500id_/http://www.themeparkworld.com:80/main/botcenter.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/botcenter.jpg"
+  },
+  "/main/botleft.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/botleft.jpg",
+   "ts": "20001017121343",
+   "sha256": "bcc0366cb45da7f2a8b283d068bd3a07944a7120f042fe99d09678259b675b95",
+   "wayback": "https://web.archive.org/web/20001017121343id_/http://www.themeparkworld.com:80/main/botleft.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/botleft.jpg"
+  },
+  "/main/botleft2.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/botleft2.jpg",
+   "ts": "20010630055145",
+   "sha256": "898019419688e5a174556da3c0fb3a71f0954ff6322dda3483e2ea96766420d3",
+   "wayback": "https://web.archive.org/web/20010630055145id_/http://www.themeparkworld.com:80/main/botleft2.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/botleft2.jpg"
+  },
+  "/main/botright.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/botright.jpg",
+   "ts": "20001017093958",
+   "sha256": "0a69bcb7c1aaa543c7025079e02fce0047d73555df12c16fddd0a30207a439fe",
+   "wayback": "https://web.archive.org/web/20001017093958id_/http://www.themeparkworld.com:80/main/botright.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/botright.jpg"
+  },
+  "/main/botright2.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/botright2.jpg",
+   "ts": "20010630055956",
+   "sha256": "096569f26400a899a14629b57880cbf87841ec9124693a04c06c97b67cafe62e",
+   "wayback": "https://web.archive.org/web/20010630055956id_/http://www.themeparkworld.com:80/main/botright2.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/botright2.jpg"
+  },
+  "/main/bubbles.swf": {
+   "original": "http://www.simthemepark.com:80/main/bubbles.swf",
+   "ts": "20001008135551",
+   "sha256": "53a1747b446b576451631febda3a4670578bd3e4799d58d70d52f1e83b5798cd",
+   "wayback": "https://web.archive.org/web/20001008135551id_/http://www.simthemepark.com:80/main/bubbles.swf"
+  },
+  "/main/chars.jpg": {
+   "original": "http://themeparkworld.com:80/main/chars.jpg",
+   "ts": "20010825151147",
+   "sha256": "29e1617bb5ba2eb42e9db674dedcf89f64560f679ae614857a4d4ffe5d39566c",
+   "wayback": "https://web.archive.org/web/20010825151147id_/http://themeparkworld.com:80/main/chars.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/chars.jpg"
+  },
+  "/main/happykids.gif": {
+   "original": "http://www.themeparkworld.com:80/main/happykids.gif",
+   "ts": "20010623202045",
+   "sha256": "5089df4a686f89557b546673b34a27908b30cd9dc4da9e4fcc7d7f3c334ed9af",
+   "wayback": "https://web.archive.org/web/20010623202045id_/http://www.themeparkworld.com:80/main/happykids.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/happykids.gif"
+  },
+  "/main/images/buttons.gif": {
+   "original": "http://www.themeparkworld.com:80/main/images/buttons.gif",
+   "ts": "20010630013058",
+   "sha256": "cef9078044d7bda56097988f6f94c2d567ef603cf2d06c88b482451bb0059deb",
+   "wayback": "https://web.archive.org/web/20010630013058id_/http://www.themeparkworld.com:80/main/images/buttons.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/images/buttons.gif"
+  },
+  "/main/images/click.gif": {
+   "original": "http://www.themeparkworld.com:80/main/images/click.gif",
+   "ts": "20010630013623",
+   "sha256": "4fa6f77b7493012c2470fe4ed33f586bc846025abbc51e6698584ecb167557a5",
+   "wayback": "https://web.archive.org/web/20010630013623id_/http://www.themeparkworld.com:80/main/images/click.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/images/click.gif"
+  },
+  "/main/images/welcometotpw.gif": {
+   "original": "http://themeparkworld.com:80/main/images/welcometotpw.gif",
+   "ts": "20020106214133",
+   "sha256": "549b1fc916a58aac76c7166fde9d5040153a9011a35a44b6192da018b0ab77d8",
+   "wayback": "https://web.archive.org/web/20020106214133id_/http://themeparkworld.com:80/main/images/welcometotpw.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/images/welcometotpw.gif"
+  },
+  "/main/left.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/left.jpg",
+   "ts": "20001017105648",
+   "sha256": "6275c775be9c61f7b4fff584be378c12eb60991b8b9e93e45542529bed54ca56",
+   "wayback": "https://web.archive.org/web/20001017105648id_/http://www.themeparkworld.com:80/main/left.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/left.jpg"
+  },
+  "/main/leftbg.jpg": {
+   "original": "http://www.simthemepark.com:80/main/leftbg.jpg",
+   "ts": "20000816000122",
+   "sha256": "7124d81abe6b0748f2e637b954b48c926abe4fe7ca68d4c9c6e9831662ad86c4",
+   "wayback": "https://web.archive.org/web/20000816000122id_/http://www.simthemepark.com:80/main/leftbg.jpg"
+  },
+  "/main/main.swf": {
+   "original": "http://www.themeparkworld.com:80/main/main.swf",
+   "ts": "20040618165504",
+   "sha256": "bc892165437a20aa77ca560db6c668d40433dbdb4ad245992187a27a0c5387a5",
+   "wayback": "https://web.archive.org/web/20040618165504id_/http://www.themeparkworld.com:80/main/main.swf",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/main.swf"
+  },
+  "/main/newstitles.asp": {
+   "original": "http://www.simthemepark.com:80/main/newstitles.asp",
+   "ts": "20000711000921",
+   "sha256": "d5c72e8ae9d4ab83181ec259722f332c32ae0d184d15ada9a960005803258ee9",
+   "wayback": "https://web.archive.org/web/20000711000921id_/http://www.simthemepark.com:80/main/newstitles.asp"
+  },
+  "/main/pictures2/images/tpw0022_jpg.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/pictures2/images/TPW0022_jpg.jpg",
+   "ts": "20010624033334",
+   "sha256": "b62c7fa774540efd9faaa69f37c9be84504180f3ce92866fd386b0a753a91fe2",
+   "wayback": "https://web.archive.org/web/20010624033334id_/http://www.themeparkworld.com:80/main/pictures2/images/TPW0022_jpg.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/pictures2/images/tpw0022_jpg.jpg"
+  },
+  "/main/pictures2/images/tpw0023_jpg.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/pictures2/images/TPW0023_jpg.jpg",
+   "ts": "20010624033046",
+   "sha256": "47a0b4676bd686f48cdd80028cd10938f685520e4518df4ef016682f6356fee1",
+   "wayback": "https://web.archive.org/web/20010624033046id_/http://www.themeparkworld.com:80/main/pictures2/images/TPW0023_jpg.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/pictures2/images/tpw0023_jpg.jpg"
+  },
+  "/main/right.jpg": {
+   "original": "http://www.simthemepark.com:80/main/right.jpg",
+   "ts": "20000816000313",
+   "sha256": "df4c14e9a91886dc5a9e7b34b9bcfae1a1e29a57adddfd7d80c8589ed05d5a6b",
+   "wayback": "https://web.archive.org/web/20000816000313id_/http://www.simthemepark.com:80/main/right.jpg"
+  },
+  "/main/right_bg.jpg": {
+   "original": "http://www.simthemepark.com:80/main/right_bg.jpg",
+   "ts": "20000816000309",
+   "sha256": "39da0ac7d21b833ff25b110c3e9b2236c22e608b6d967dbb628ddbfa9954972f",
+   "wayback": "https://web.archive.org/web/20000816000309id_/http://www.simthemepark.com:80/main/right_bg.jpg"
+  },
+  "/main/rightgreen.jpg": {
+   "original": "http://www.simthemepark.com:80/main/rightgreen.jpg",
+   "ts": "20001001162031",
+   "sha256": "80bc4ae7c6ef5b6cac53c95201404011e065f91c32dfc3d1001c7eb5db9d5b50",
+   "wayback": "https://web.archive.org/web/20001001162031id_/http://www.simthemepark.com:80/main/rightgreen.jpg"
+  },
+  "/main/topcenter.gif": {
+   "original": "http://www.themeparkworld.com:80/main/topcenter.gif",
+   "ts": "20001017101553",
+   "sha256": "85a0a8a9de0b10645e7e1bad31a504d30b9eeb488b75354925f67ae79b4c9c49",
+   "wayback": "https://web.archive.org/web/20001017101553id_/http://www.themeparkworld.com:80/main/topcenter.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/topcenter.gif"
+  },
+  "/main/topleft.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/topleft.jpg",
+   "ts": "20001017115725",
+   "sha256": "0eb519d72d8c24cd19da51ded89814c7084285ea8f8c9d74039330c476ec0afe",
+   "wayback": "https://web.archive.org/web/20001017115725id_/http://www.themeparkworld.com:80/main/topleft.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/topleft.jpg"
+  },
+  "/main/topright.jpg": {
+   "original": "http://www.themeparkworld.com:80/main/topright.jpg",
+   "ts": "20001017130929",
+   "sha256": "d5ef94a05392d05c8d31b864292c46672a2149284eee531e4d5f6a8c8295f61b",
+   "wayback": "https://web.archive.org/web/20001017130929id_/http://www.themeparkworld.com:80/main/topright.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/topright.jpg"
+  },
+  "/main/tpwlogo.gif": {
+   "original": "http://www.themeparkworld.com:80/main/tpwlogo.gif",
+   "ts": "20001017095701",
+   "sha256": "6cd8a9563c08a56df4e634eca7ef978a5b2ad7ce5a7e46c6b9de416702e5a172",
+   "wayback": "https://web.archive.org/web/20001017095701id_/http://www.themeparkworld.com:80/main/tpwlogo.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/main/tpwlogo.gif"
+  },
+  "/mainspa/main.swf": {
+   "original": "http://www.themeparkworld.com:80/mainspa/main.swf",
+   "ts": "20041019145923",
+   "sha256": "b28ea4986cfbe933643f3560c972614b9a8b11af685106c94a6e3beb9ca833c5",
+   "wayback": "https://web.archive.org/web/20041019145923id_/http://www.themeparkworld.com:80/mainspa/main.swf",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/mainspa/main.swf"
+  },
+  "/mainus/bubbles.swf": {
+   "original": "http://www.simthemepark.com:80/mainus/bubbles.swf",
+   "ts": "20001019010328",
+   "sha256": "53a1747b446b576451631febda3a4670578bd3e4799d58d70d52f1e83b5798cd",
+   "wayback": "https://web.archive.org/web/20001019010328id_/http://www.simthemepark.com:80/mainus/bubbles.swf"
+  },
+  "/mainus/main.htm__style-s08subcat.html": {
+   "original": "http://www.simthemepark.com:80/mainus/main.htm?style=s08subcat",
+   "ts": "20010717133942",
+   "sha256": "e898e5e7379940fccc3670858885989d38d29d88ab05c1419750ad507209580d",
+   "wayback": "https://web.archive.org/web/20010717133942id_/http://www.simthemepark.com:80/mainus/main.htm?style=s08subcat"
+  },
+  "/mainus/main.swf": {
+   "original": "http://www.themeparkworld.com:80/mainus/main.swf",
+   "ts": "20040612033757",
+   "sha256": "7fbda23bc828f0f4f32d55c271070dd3ec9e2832adba61312478d91e20ee3ad6",
+   "wayback": "https://web.archive.org/web/20040612033757id_/http://www.themeparkworld.com:80/mainus/main.swf",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/mainus/main.swf"
+  },
+  "/mainus/news.swf": {
+   "original": "http://www.simthemepark.com:80/mainus/news.swf",
+   "ts": "20001017122143",
+   "sha256": "e97acbe32c33120278d091354485c0f70e8fe41ca4e6537e75f7cb811fcb3a5f",
+   "wayback": "https://web.archive.org/web/20001017122143id_/http://www.simthemepark.com:80/mainus/news.swf"
+  },
+  "/mainus/newsflash.asp": {
+   "original": "http://www.simthemepark.com:80/mainus/newsflash.asp",
+   "ts": "20010623082111",
+   "sha256": "7fb476ee8bfba5a57c4d4c34b9bcb69861a01d75b61082a7fb8db85b469896bd",
+   "wayback": "https://web.archive.org/web/20010623082111id_/http://www.simthemepark.com:80/mainus/newsflash.asp"
+  },
+  "/mainus/newstitles.asp": {
+   "original": "http://www.simthemepark.com:80/mainus/newstitles.asp",
+   "ts": "20001214101000",
+   "sha256": "6d8de24d6fd4814ec62d95bd257d35a2dc32b70cabdcea6b6c33d3288434171f",
+   "wayback": "https://web.archive.org/web/20001214101000id_/http://www.simthemepark.com:80/mainus/newstitles.asp"
+  },
+  "/mainus/psxthumbs.swf": {
+   "original": "http://www.simthemepark.com:80/mainus/psxthumbs.swf",
+   "ts": "20001017122641",
+   "sha256": "4a09faa27a2658edc2cf543146b0f13042fe1982d928d19adeb15f0a255a2f57",
+   "wayback": "https://web.archive.org/web/20001017122641id_/http://www.simthemepark.com:80/mainus/psxthumbs.swf"
+  },
+  "/mainus/stplogo.gif": {
+   "original": "http://www.simthemepark.com:80/mainus/stplogo.gif",
+   "ts": "20010706141959",
+   "sha256": "53f272207e79cc51fb127864b0ce90010645405953876299a96ac34598bc4c27",
+   "wayback": "https://web.archive.org/web/20010706141959id_/http://www.simthemepark.com:80/mainus/stplogo.gif"
+  },
+  "/mainus/topleft.jpg": {
+   "original": "http://www.simthemepark.com:80/mainus/topleft.jpg",
+   "ts": "20010706142019",
+   "sha256": "0eb519d72d8c24cd19da51ded89814c7084285ea8f8c9d74039330c476ec0afe",
+   "wayback": "https://web.archive.org/web/20010706142019id_/http://www.simthemepark.com:80/mainus/topleft.jpg"
+  },
+  "/mainus/topright.jpg": {
+   "original": "http://www.simthemepark.com:80/mainus/topright.jpg",
+   "ts": "20010706141743",
+   "sha256": "d5ef94a05392d05c8d31b864292c46672a2149284eee531e4d5f6a8c8295f61b",
+   "wayback": "https://web.archive.org/web/20010706141743id_/http://www.simthemepark.com:80/mainus/topright.jpg"
+  },
+  "/ps2/tpwps2.swf": {
+   "original": "http://www.themeparkworld.com:80/ps2/tpwps2.swf",
+   "ts": "20040711211812",
+   "sha256": "8d9213149b013d9006f9ff87a82c3fc186071504cd763bda0d84270573fb6e21",
+   "wayback": "https://web.archive.org/web/20040711211812id_/http://www.themeparkworld.com:80/ps2/tpwps2.swf",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/ps2/tpwps2.swf"
+  },
+  "/robots.txt": {
+   "original": "http://simthemepark.com/robots.txt",
+   "ts": "20130731155908",
+   "sha256": "fcf0a480123ee5bd58bf9edfbcf3b6e2a70d5ec616b618edfe3e25f381475060",
+   "wayback": "https://web.archive.org/web/20130731155908id_/http://simthemepark.com/robots.txt"
+  },
+  "/splash_images/back.jpg": {
+   "original": "http://www.themeparkworld.com:80/splash_images/back.jpg",
+   "ts": "20001017115651",
+   "sha256": "9c0df0d41f0d15802de671c186be17f127900266afb479c20141514cf2335e85",
+   "wayback": "https://web.archive.org/web/20001017115651id_/http://www.themeparkworld.com:80/splash_images/back.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/back.jpg"
+  },
+  "/splash_images/button2over.gif": {
+   "original": "http://www.themeparkworld.com:80/splash_images/button2over.gif",
+   "ts": "20001017095856",
+   "sha256": "42e5edfc0075c56f17bd99358266bf98edcd85fad46df4c10f03263b74e5b9f4",
+   "wayback": "https://web.archive.org/web/20001017095856id_/http://www.themeparkworld.com:80/splash_images/button2over.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/button2over.gif"
+  },
+  "/splash_images/buttonover.gif": {
+   "original": "http://www.themeparkworld.com:80/splash_images/buttonover.gif",
+   "ts": "20001017120745",
+   "sha256": "044300255bb9c491fd404a4f04e80b3aee5f23bc2b9579ac9b355d913c084c91",
+   "wayback": "https://web.archive.org/web/20001017120745id_/http://www.themeparkworld.com:80/splash_images/buttonover.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/buttonover.gif"
+  },
+  "/splash_images/dark1.gif": {
+   "original": "http://www.themeparkworld.com:80/splash_images/dark1.gif",
+   "ts": "20001017125238",
+   "sha256": "d07c43318f93c2207e76abedbeb77022d34422130d311707c5ef690efe7887bc",
+   "wayback": "https://web.archive.org/web/20001017125238id_/http://www.themeparkworld.com:80/splash_images/dark1.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/dark1.gif"
+  },
+  "/splash_images/dark2.gif": {
+   "original": "http://www.themeparkworld.com:80/splash_images/dark2.gif",
+   "ts": "20001017093531",
+   "sha256": "ca1866197f45f8c70186a3dd5b7189f53a47904b576cf1b74707736172eae406",
+   "wayback": "https://web.archive.org/web/20001017093531id_/http://www.themeparkworld.com:80/splash_images/dark2.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/dark2.gif"
+  },
+  "/splash_images/dark3.gif": {
+   "original": "http://www.themeparkworld.com:80/splash_images/dark3.gif",
+   "ts": "20001017125746",
+   "sha256": "7285a0629d6108c9bb14e9a0e1364edd10845bd82be3552607f5f5600c28a84e",
+   "wayback": "https://web.archive.org/web/20001017125746id_/http://www.themeparkworld.com:80/splash_images/dark3.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/dark3.gif"
+  },
+  "/splash_images/eagamesmed.jpg": {
+   "original": "http://www.themeparkworld.com:80/splash_images/EAGAMESMED.jpg",
+   "ts": "20001017095316",
+   "sha256": "8b58588b3b3123f1f74a90e2ac14279877380213584a8b93a85a593bd4298655",
+   "wayback": "https://web.archive.org/web/20001017095316id_/http://www.themeparkworld.com:80/splash_images/EAGAMESMED.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/eagamesmed.jpg"
+  },
+  "/splash_images/index_leftblue.jpg": {
+   "original": "http://www.themeparkworld.com:80/splash_images/index_leftblue.jpg",
+   "ts": "20031025192608",
+   "sha256": "9fe8657d79467dd9b456291684acd63d1af47d96cbd1296684ff146e666d2c23",
+   "wayback": "https://web.archive.org/web/20031025192608id_/http://www.themeparkworld.com:80/splash_images/index_leftblue.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/index_leftblue.jpg"
+  },
+  "/splash_images/index_r1_c01.jpg": {
+   "original": "http://www.simthemepark.com:80/splash_images/index_r1_c01.jpg",
+   "ts": "20010706124512",
+   "sha256": "43c23136aea9d959ee2f1f2ebdf9b08c823d1eb89339c5fd0be65a213839b7e8",
+   "wayback": "https://web.archive.org/web/20010706124512id_/http://www.simthemepark.com:80/splash_images/index_r1_c01.jpg"
+  },
+  "/splash_images/index_r2_c01.jpg": {
+   "original": "http://www.simthemepark.com:80/splash_images/index_r2_c01.jpg",
+   "ts": "20010706124504",
+   "sha256": "bc0f764dad07387232288b4a92fdc4465b1beb28b2d06c0cecf2cf59801d67e6",
+   "wayback": "https://web.archive.org/web/20010706124504id_/http://www.simthemepark.com:80/splash_images/index_r2_c01.jpg"
+  },
+  "/splash_images/index_r2_c04.jpg": {
+   "original": "http://themeparkworld.com:80/splash_images/index_r2_c04.jpg",
+   "ts": "20011103151008",
+   "sha256": "d7747e5731a221d8c5688be0a165ad532e0152e74bfa4db552dab52819470f9a",
+   "wayback": "https://web.archive.org/web/20011103151008id_/http://themeparkworld.com:80/splash_images/index_r2_c04.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/index_r2_c04.jpg"
+  },
+  "/splash_images/index_r2_c09.jpg": {
+   "original": "http://www.simthemepark.com:80/splash_images/index_r2_c09.jpg",
+   "ts": "20010706124459",
+   "sha256": "3d1c246545f87db8ea2d699e20c9b2c3b95d7e65aaf1dfc456ac864ae543c60f",
+   "wayback": "https://web.archive.org/web/20010706124459id_/http://www.simthemepark.com:80/splash_images/index_r2_c09.jpg"
+  },
+  "/splash_images/index_r3_c01.jpg": {
+   "original": "http://www.simthemepark.com:80/splash_images/index_r3_c01.jpg",
+   "ts": "20010706124506",
+   "sha256": "e62cb59ff4f298180187cdf591ff531f9195f200acda791d6f5a17b238245731",
+   "wayback": "https://web.archive.org/web/20010706124506id_/http://www.simthemepark.com:80/splash_images/index_r3_c01.jpg"
+  },
+  "/splash_images/index_r4_c01.jpg": {
+   "original": "http://www.simthemepark.com:80/splash_images/index_r4_c01.jpg",
+   "ts": "20010706124510",
+   "sha256": "8b2c216e48e96892d5eeb73756b9b558f0f38a456fa3caf16efe01da7da60f7d",
+   "wayback": "https://web.archive.org/web/20010706124510id_/http://www.simthemepark.com:80/splash_images/index_r4_c01.jpg"
+  },
+  "/splash_images/index_r4_c05.jpg": {
+   "original": "http://www.themeparkworld.com:80/splash_images/index_r4_c05.jpg",
+   "ts": "20010602222715",
+   "sha256": "a43b8d1d0e6ff05b5bc2d38ce92024df5dd4c78b36231665b84fd884874a0ee7",
+   "wayback": "https://web.archive.org/web/20010602222715id_/http://www.themeparkworld.com:80/splash_images/index_r4_c05.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/index_r4_c05.jpg"
+  },
+  "/splash_images/index_r4_c08.jpg": {
+   "original": "http://www.themeparkworld.com:80/splash_images/index_r4_c08.jpg",
+   "ts": "20010602222955",
+   "sha256": "83a49896fe97e480ba2d3c37708dbf2bad647fc254336d98e2b25b357fb39a07",
+   "wayback": "https://web.archive.org/web/20010602222955id_/http://www.themeparkworld.com:80/splash_images/index_r4_c08.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/index_r4_c08.jpg"
+  },
+  "/splash_images/index_r5_c03.jpg": {
+   "original": "http://themeparkworld.com:80/splash_images/index_r5_c03.jpg",
+   "ts": "20020326202806",
+   "sha256": "1824041f2c05b89b140d241953674abef53e0f66361d241758df0a09ef958f96",
+   "wayback": "https://web.archive.org/web/20020326202806id_/http://themeparkworld.com:80/splash_images/index_r5_c03.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/index_r5_c03.jpg"
+  },
+  "/splash_images/over1.gif": {
+   "original": "http://www.themeparkworld.com:80/splash_images/over1.gif",
+   "ts": "20001017102313",
+   "sha256": "7dd22822f2b64443e69e9b4e36e8b3f772641094b42db19682255c0a597ccbfd",
+   "wayback": "https://web.archive.org/web/20001017102313id_/http://www.themeparkworld.com:80/splash_images/over1.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/over1.gif"
+  },
+  "/splash_images/over2.gif": {
+   "original": "http://www.themeparkworld.com:80/splash_images/over2.gif",
+   "ts": "20001017113207",
+   "sha256": "bdc1387e1da799acbba92b8d03ec95178f98819b5484c8ce0f0cfc98aedd7944",
+   "wayback": "https://web.archive.org/web/20001017113207id_/http://www.themeparkworld.com:80/splash_images/over2.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/over2.gif"
+  },
+  "/splash_images/over3.gif": {
+   "original": "http://www.themeparkworld.com:80/splash_images/over3.gif",
+   "ts": "20001017125842",
+   "sha256": "d9f0fb97bbda529c73c07901e2498e46b85aa62e2a640238c9507c76eb6ba15d",
+   "wayback": "https://web.archive.org/web/20001017125842id_/http://www.themeparkworld.com:80/splash_images/over3.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/over3.gif"
+  },
+  "/splash_images/rp_icon.gif": {
+   "original": "http://www.themeparkworld.com:80/splash_images/RP_icon.gif",
+   "ts": "20001017113542",
+   "sha256": "a3ed9ac8bd98fda34bf49a882e44e41863f888511416278f9ca93fcfc72ff82a",
+   "wayback": "https://web.archive.org/web/20001017113542id_/http://www.themeparkworld.com:80/splash_images/RP_icon.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/rp_icon.gif"
+  },
+  "/splash_images/shim.gif": {
+   "original": "http://www.simthemepark.com:80/splash_images/shim.gif",
+   "ts": "20010706124458",
+   "sha256": "89fe0ee6020314794fc2cfeacf3d10c31050cfe56f8ebddf1ed0a33fbe941fa7",
+   "wayback": "https://web.archive.org/web/20010706124458id_/http://www.simthemepark.com:80/splash_images/shim.gif"
+  },
+  "/splash_images/stp_dark.jpg": {
+   "original": "http://www.themeparkworld.com:80/splash_images/stp_dark.jpg",
+   "ts": "20010602224924",
+   "sha256": "450e94e5eb86b5e96a12a17ccd9f6e1428c3bc555351740a0485bcc1a49531a5",
+   "wayback": "https://web.archive.org/web/20010602224924id_/http://www.themeparkworld.com:80/splash_images/stp_dark.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/stp_dark.jpg"
+  },
+  "/splash_images/stp_light.jpg": {
+   "original": "http://themeparkworld.com:80/splash_images/stp_light.jpg",
+   "ts": "20011103150153",
+   "sha256": "4f65b57212ceaaccb3a9827c5e4f49d436a72f34b7900e78470b894b7a317af1",
+   "wayback": "https://web.archive.org/web/20011103150153id_/http://themeparkworld.com:80/splash_images/stp_light.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/stp_light.jpg"
+  },
+  "/splash_images/tpi_dark.jpg": {
+   "original": "http://themeparkworld.com:80/splash_images/tpi_dark.jpg",
+   "ts": "20010815084747",
+   "sha256": "439dc3a6e1cd1138e39f29342441d29e6a79222c30291bf45c80b36c5a312883",
+   "wayback": "https://web.archive.org/web/20010815084747id_/http://themeparkworld.com:80/splash_images/tpi_dark.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/tpi_dark.jpg"
+  },
+  "/splash_images/tpi_light.jpg": {
+   "original": "http://themeparkworld.com:80/splash_images/tpi_light.jpg",
+   "ts": "20011103150356",
+   "sha256": "e81ceccd0e9a8c24eefa522a2c20e8b94fc16c230634bede0322a493764cd8ff",
+   "wayback": "https://web.archive.org/web/20011103150356id_/http://themeparkworld.com:80/splash_images/tpi_light.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/tpi_light.jpg"
+  },
+  "/splash_images/tpw_dark.jpg": {
+   "original": "http://www.simthemepark.com:80/splash_images/tpw_dark.jpg",
+   "ts": "20010706124502",
+   "sha256": "0f4035df2ea3dd739111eccb7916b063b8ac1ec52f7889ae81e44278eb958b70",
+   "wayback": "https://web.archive.org/web/20010706124502id_/http://www.simthemepark.com:80/splash_images/tpw_dark.jpg"
+  },
+  "/splash_images/tpw_light.jpg": {
+   "original": "http://themeparkworld.com:80/splash_images/tpw_light.jpg",
+   "ts": "20011103150232",
+   "sha256": "913d91b672e3918414dcb55ad2f6640b2c9ba82b9da13d460bc3183a76186f16",
+   "wayback": "https://web.archive.org/web/20011103150232id_/http://themeparkworld.com:80/splash_images/tpw_light.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/tpw_light.jpg"
+  },
+  "/splash_images/tpwps2_dark.jpg": {
+   "original": "http://www.themeparkworld.com:80/splash_images/tpwps2_dark.jpg",
+   "ts": "20010602231712",
+   "sha256": "055e7fac32240b152c7dc614ae84ed1f9ba518e3774454282ba9a6498bc0e5d9",
+   "wayback": "https://web.archive.org/web/20010602231712id_/http://www.themeparkworld.com:80/splash_images/tpwps2_dark.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/tpwps2_dark.jpg"
+  },
+  "/splash_images/tpwps2_light.jpg": {
+   "original": "http://themeparkworld.com:80/splash_images/tpwps2_light.jpg",
+   "ts": "20011103150148",
+   "sha256": "6d7eecd815fd7bc9e6d0948836129b0cd731b32898124d837e157a937ad02ba4",
+   "wayback": "https://web.archive.org/web/20011103150148id_/http://themeparkworld.com:80/splash_images/tpwps2_light.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/splash_images/tpwps2_light.jpg"
+  },
+  "/tpw/ea_extras/frame/images/botleft.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/ea_extras/frame/images/botleft.jpg",
+   "ts": "20010905170830",
+   "sha256": "20d64203075c1e9614e566be79365dc1639954f9b7ad5f64ae0eb3adbd21d2ea",
+   "wayback": "https://web.archive.org/web/20010905170830id_/http://themeparkworld.com:80/tpw/ea_extras/frame/images/botleft.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/frame/images/botleft.jpg"
+  },
+  "/tpw/ea_extras/frame/images/botright.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/ea_extras/frame/images/botright.jpg",
+   "ts": "20010905172638",
+   "sha256": "a542557320bcbd9a46530f9253666738b38a23592a90111af03f72b51fe319a6",
+   "wayback": "https://web.archive.org/web/20010905172638id_/http://themeparkworld.com:80/tpw/ea_extras/frame/images/botright.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/frame/images/botright.jpg"
+  },
+  "/tpw/ea_extras/frame/images/topleft.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/ea_extras/frame/images/topleft.jpg",
+   "ts": "20020106231740",
+   "sha256": "1f9ab50c61e5cc3bf282da1b6e45d90f8f7b32963cea6dcc3eadd472184fac7b",
+   "wayback": "https://web.archive.org/web/20020106231740id_/http://themeparkworld.com:80/tpw/ea_extras/frame/images/topleft.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/frame/images/topleft.jpg"
+  },
+  "/tpw/ea_extras/frame/images/topright.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/ea_extras/frame/images/topright.jpg",
+   "ts": "20010901053732",
+   "sha256": "4adeaa1e2832b58384c536ebab75d6e274d7acdb7064dc861719e4a0a7b7377d",
+   "wayback": "https://web.archive.org/web/20010901053732id_/http://themeparkworld.com:80/tpw/ea_extras/frame/images/topright.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/frame/images/topright.jpg"
+  },
+  "/tpw/ea_extras/images/nav_top_blk_box.gif": {
+   "original": "http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_box.gif",
+   "ts": "20021110144113",
+   "sha256": "a3ab27ff89a133470df1c2f4bed2cfd05910381fce174e7c035c656f4095b37f",
+   "wayback": "https://web.archive.org/web/20021110144113id_/http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_box.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/images/nav_top_blk_box.gif"
+  },
+  "/tpw/ea_extras/images/nav_top_blk_circle.gif": {
+   "original": "http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_circle.gif",
+   "ts": "20021110144254",
+   "sha256": "4edae535472056db7615e25ad02c99410ec2c5c81204e25659e652af436310c4",
+   "wayback": "https://web.archive.org/web/20021110144254id_/http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_circle.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/images/nav_top_blk_circle.gif"
+  },
+  "/tpw/ea_extras/images/nav_top_blk_eahome.gif": {
+   "original": "http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_eahome.gif",
+   "ts": "20021110144128",
+   "sha256": "f7ea5ee129e427cffb8d1daae141ad53d4153ea34d58f947ab25006bea0e5022",
+   "wayback": "https://web.archive.org/web/20021110144128id_/http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_eahome.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/images/nav_top_blk_eahome.gif"
+  },
+  "/tpw/ea_extras/images/nav_top_blk_games.gif": {
+   "original": "http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_games.gif",
+   "ts": "20021110143944",
+   "sha256": "9c7bf8187a08c01ee3e3eca280f1ecd244d8ea1ecbc26389dacb309014c5a465",
+   "wayback": "https://web.archive.org/web/20021110143944id_/http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_games.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/images/nav_top_blk_games.gif"
+  },
+  "/tpw/ea_extras/images/nav_top_blk_play.gif": {
+   "original": "http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_play.gif",
+   "ts": "20021110143921",
+   "sha256": "d4b3ed6dedb534abbcad028843670603307dce979fbf03229f388205e248b0a1",
+   "wayback": "https://web.archive.org/web/20021110143921id_/http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_play.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/images/nav_top_blk_play.gif"
+  },
+  "/tpw/ea_extras/images/nav_top_blk_store.gif": {
+   "original": "http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_store.gif",
+   "ts": "20021110143952",
+   "sha256": "13f54ccbb0c4ef834fe97ce281b2bbfff59d17e49cf27ce7420af9c64bf2dd53",
+   "wayback": "https://web.archive.org/web/20021110143952id_/http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_store.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/images/nav_top_blk_store.gif"
+  },
+  "/tpw/ea_extras/images/nav_top_blk_support.gif": {
+   "original": "http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_support.gif",
+   "ts": "20021110144105",
+   "sha256": "5f61a5f4dc55582d85a9ba37705d12a319c01890fa32d5690f126aaa269ac943",
+   "wayback": "https://web.archive.org/web/20021110144105id_/http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_support.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/images/nav_top_blk_support.gif"
+  },
+  "/tpw/ea_extras/images/nav_top_blk_triangle.gif": {
+   "original": "http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_triangle.gif",
+   "ts": "20021110144023",
+   "sha256": "9281f19440bc9f9a12f3c2b32ff53a5d772424147d25c9374d6dd534fd5daeba",
+   "wayback": "https://web.archive.org/web/20021110144023id_/http://www.themeparkworld.com/tpw/ea_extras/images/nav_top_blk_triangle.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/images/nav_top_blk_triangle.gif"
+  },
+  "/tpw/ea_extras/images/type.gif": {
+   "original": "http://www.themeparkworld.com/tpw/ea_extras/images/type.gif",
+   "ts": "20021110144247",
+   "sha256": "5e79bee9a90f9de2059912ce92d8830f776eab4cd4d64419d8d6bc098a84f4de",
+   "wayback": "https://web.archive.org/web/20021110144247id_/http://www.themeparkworld.com/tpw/ea_extras/images/type.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/images/type.gif"
+  },
+  "/tpw/ea_extras/polls/tpwgeneral/images/headleft.gif": {
+   "original": "http://www.themeparkworld.com:80/tpw/ea_extras/polls/tpwgeneral/Images/headleft.gif",
+   "ts": "20010630051132",
+   "sha256": "9620097131a1c1e9c0fd5d952a4beed56ab2ef3f8118f3f61ecd9396efe61a58",
+   "wayback": "https://web.archive.org/web/20010630051132id_/http://www.themeparkworld.com:80/tpw/ea_extras/polls/tpwgeneral/Images/headleft.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/polls/tpwgeneral/images/headleft.gif"
+  },
+  "/tpw/ea_extras/polls/tpwgeneral/images/headright.gif": {
+   "original": "http://themeparkworld.com:80/tpw/ea_extras/polls/tpwgeneral/Images/headright.gif",
+   "ts": "20021001132042",
+   "sha256": "e963a41ca91d3c53aacf5e5f59c75b6d5e2bf30fa8c0b688d1bc6e48e59a4388",
+   "wayback": "https://web.archive.org/web/20021001132042id_/http://themeparkworld.com:80/tpw/ea_extras/polls/tpwgeneral/Images/headright.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/ea_extras/polls/tpwgeneral/images/headright.gif"
+  },
+  "/tpw/enter/door2.asp__change-yes.html": {
+   "original": "http://www.simthemepark.com:80/tpw/enter/door2.asp?change=yes",
+   "ts": "20000619192248",
+   "sha256": "967c9a7888dcc72c11742fc579f803a66e58c0c3c3c0a42717c0a1ef098db4f2",
+   "wayback": "https://web.archive.org/web/20000619192248id_/http://www.simthemepark.com:80/tpw/enter/door2.asp?change=yes"
+  },
+  "/tpw/enter/generic_images/esrb.gif": {
+   "original": "http://www.simthemepark.com:80/tpw/enter/generic_images/esrb.gif",
+   "ts": "20000816000240",
+   "sha256": "52ac96da9c1cb5b0d992871befb515528f2253524d6ab5fb5abe4cbece99384e",
+   "wayback": "https://web.archive.org/web/20000816000240id_/http://www.simthemepark.com:80/tpw/enter/generic_images/esrb.gif"
+  },
+  "/tpw/eu/uk/generic/games_toys/content/dcr/jload.dcr": {
+   "original": "http://www.simthemepark.com:80/tpw/eu/uk/generic/games_toys/content/dcr/jload.dcr",
+   "ts": "20020322000220",
+   "sha256": "4ded71a3aa0ef57802b83b8bd9e4efb76d24e44328d7e95617a6d55a9f310a68",
+   "wayback": "https://web.archive.org/web/20020322000220id_/http://www.simthemepark.com:80/tpw/eu/uk/generic/games_toys/content/dcr/jload.dcr"
+  },
+  "/tpw/eu/uk/generic/generic_images/botleft.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/eu/uk/generic/generic_images/botleft.jpg",
+   "ts": "20010825161258",
+   "sha256": "20d64203075c1e9614e566be79365dc1639954f9b7ad5f64ae0eb3adbd21d2ea",
+   "wayback": "https://web.archive.org/web/20010825161258id_/http://themeparkworld.com:80/tpw/eu/uk/generic/generic_images/botleft.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/eu/uk/generic/generic_images/botleft.jpg"
+  },
+  "/tpw/eu/uk/generic/generic_images/botright.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/eu/uk/generic/generic_images/botright.jpg",
+   "ts": "20010825163804",
+   "sha256": "a542557320bcbd9a46530f9253666738b38a23592a90111af03f72b51fe319a6",
+   "wayback": "https://web.archive.org/web/20010825163804id_/http://themeparkworld.com:80/tpw/eu/uk/generic/generic_images/botright.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/eu/uk/generic/generic_images/botright.jpg"
+  },
+  "/tpw/eu/uk/generic/generic_images/topleft.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/eu/uk/generic/generic_images/topleft.jpg",
+   "ts": "20010905183519",
+   "sha256": "63fbb252123cb90bd568e7188da8708f173d001d622a7bfd61ce5f3324074ecc",
+   "wayback": "https://web.archive.org/web/20010905183519id_/http://themeparkworld.com:80/tpw/eu/uk/generic/generic_images/topleft.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/eu/uk/generic/generic_images/topleft.jpg"
+  },
+  "/tpw/eu/uk/generic/generic_images/topright.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/eu/uk/generic/generic_images/topright.jpg",
+   "ts": "20010905190404",
+   "sha256": "4adeaa1e2832b58384c536ebab75d6e274d7acdb7064dc861719e4a0a7b7377d",
+   "wayback": "https://web.archive.org/web/20010905190404id_/http://themeparkworld.com:80/tpw/eu/uk/generic/generic_images/topright.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/eu/uk/generic/generic_images/topright.jpg"
+  },
+  "/tpw/eu/uk/shocked/wonder_land/index.swf": {
+   "original": "http://www.simthemepark.com:80/tpw/eu/uk/shocked/wonder_land/index.swf",
+   "ts": "20000711031202",
+   "sha256": "268aa164a772ef73f122ad070963c35f9939d188eef9b11ff5cbb856a72cfb20",
+   "wayback": "https://web.archive.org/web/20000711031202id_/http://www.simthemepark.com:80/tpw/eu/uk/shocked/wonder_land/index.swf"
+  },
+  "/tpw/gameregister/reg/images/botleft.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/botleft.jpg",
+   "ts": "20010825171215",
+   "sha256": "20d64203075c1e9614e566be79365dc1639954f9b7ad5f64ae0eb3adbd21d2ea",
+   "wayback": "https://web.archive.org/web/20010825171215id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/botleft.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/botleft.jpg"
+  },
+  "/tpw/gameregister/reg/images/botright.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/botright.jpg",
+   "ts": "20010826232332",
+   "sha256": "a542557320bcbd9a46530f9253666738b38a23592a90111af03f72b51fe319a6",
+   "wayback": "https://web.archive.org/web/20010826232332id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/botright.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/botright.jpg"
+  },
+  "/tpw/gameregister/reg/images/changelang.gif": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/ChangeLang.gif",
+   "ts": "20010905192514",
+   "sha256": "4608213a68db00afce4d26c062162458816e143c94b4f07aa4a77071861e42ad",
+   "wayback": "https://web.archive.org/web/20010905192514id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/ChangeLang.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/changelang.gif"
+  },
+  "/tpw/gameregister/reg/images/continue.gif": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/continue.gif",
+   "ts": "20011229133836",
+   "sha256": "303916dea33ce6ce658d3ac9b3ada525eb51bfdf2aff06de93787ccc8bed4ef7",
+   "wayback": "https://web.archive.org/web/20011229133836id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/continue.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/continue.gif"
+  },
+  "/tpw/gameregister/reg/images/esrb_blank.gif": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/esrb_blank.gif",
+   "ts": "20011229134328",
+   "sha256": "2efa8264986bfeb456315f95ab2db2663280416f20a498d764029ae4542c6446",
+   "wayback": "https://web.archive.org/web/20011229134328id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/esrb_blank.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/esrb_blank.gif"
+  },
+  "/tpw/gameregister/reg/images/left.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/left.jpg",
+   "ts": "20010905200056",
+   "sha256": "8c0b66975ddbbe549ecf7add8ae6586e1fd0ffb1e36fe2654ff7917a4d451edf",
+   "wayback": "https://web.archive.org/web/20010905200056id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/left.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/left.jpg"
+  },
+  "/tpw/gameregister/reg/images/leftbg.gif": {
+   "original": "http://www.themeparkworld.com:80/tpw/gameregister/reg/images/leftbg.gif",
+   "ts": "20000827174621",
+   "sha256": "874cbbe2c86ce07f6741cc970826263ec356691b880ada3deeeb211ed77e7e36",
+   "wayback": "https://web.archive.org/web/20000827174621id_/http://www.themeparkworld.com:80/tpw/gameregister/reg/images/leftbg.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/leftbg.gif"
+  },
+  "/tpw/gameregister/reg/images/right.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/right.jpg",
+   "ts": "20010905202016",
+   "sha256": "9d8c6d6687fce61b4b1e2bafbcb8863553e6c2f1850b33a69d4a32845359e623",
+   "wayback": "https://web.archive.org/web/20010905202016id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/right.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/right.jpg"
+  },
+  "/tpw/gameregister/reg/images/topleft.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/topleft.jpg",
+   "ts": "20010905204212",
+   "sha256": "1f9ab50c61e5cc3bf282da1b6e45d90f8f7b32963cea6dcc3eadd472184fac7b",
+   "wayback": "https://web.archive.org/web/20010905204212id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/topleft.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/topleft.jpg"
+  },
+  "/tpw/gameregister/reg/images/topright.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/topright.jpg",
+   "ts": "20010905210718",
+   "sha256": "4adeaa1e2832b58384c536ebab75d6e274d7acdb7064dc861719e4a0a7b7377d",
+   "wayback": "https://web.archive.org/web/20010905210718id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/topright.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/topright.jpg"
+  },
+  "/tpw/gameregister/reg/images/tpwlogo.gif": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/reg/images/tpwlogo.gif",
+   "ts": "20010905214041",
+   "sha256": "62410129cfd0b8d0b05878e627a63f97ea8e7954163fce22a903d19b33903bca",
+   "wayback": "https://web.archive.org/web/20010905214041id_/http://themeparkworld.com:80/tpw/gameregister/reg/images/tpwlogo.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/reg/images/tpwlogo.gif"
+  },
+  "/tpw/gameregister/uk/images/tpwlogo.gif": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/uk/images/tpwlogo.gif",
+   "ts": "20010826233621",
+   "sha256": "62410129cfd0b8d0b05878e627a63f97ea8e7954163fce22a903d19b33903bca",
+   "wayback": "https://web.archive.org/web/20010826233621id_/http://themeparkworld.com:80/tpw/gameregister/uk/images/tpwlogo.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/uk/images/tpwlogo.gif"
+  },
+  "/tpw/gameregister/uk/mythemepark/top10parks.asp": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/uk/mythemepark/top10parks.asp",
+   "ts": "20000711052938",
+   "sha256": "a87d5fcc3002dae7e990169e8925ddd574c9a524bcd95b2089e77e2e9371b10e",
+   "wayback": "https://web.archive.org/web/20000711052938id_/http://www.simthemepark.com:80/tpw/gameregister/uk/mythemepark/top10parks.asp"
+  },
+  "/tpw/gameregister/uk/mythemepark/top10players.asp": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/uk/mythemepark/top10players.asp",
+   "ts": "20001010051426",
+   "sha256": "75a7630bd9f6e4c960761c833e0b027cb6c4c91fa86a6f650dde397eff8697bc",
+   "wayback": "https://web.archive.org/web/20001010051426id_/http://www.simthemepark.com:80/tpw/gameregister/uk/mythemepark/top10players.asp"
+  },
+  "/tpw/gameregister/us/images/stpwlogo.gif": {
+   "original": "http://themeparkworld.com:80/tpw/gameregister/us/images/stpwlogo.gif",
+   "ts": "20020403143106",
+   "sha256": "a24f02fc1948e9a8c172585556c8a889cc0c85de829d5eee70a1c4d56f890c9b",
+   "wayback": "https://web.archive.org/web/20020403143106id_/http://themeparkworld.com:80/tpw/gameregister/us/images/stpwlogo.gif",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/gameregister/us/images/stpwlogo.gif"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-120437.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=120437",
+   "ts": "20021011141936",
+   "sha256": "fb08284d2e2e618bf97c2542f50e4e2d31e2a9b1d26e933607f48e07be2327d4",
+   "wayback": "https://web.archive.org/web/20021011141936id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=120437"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-18949.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=18949",
+   "ts": "20021011141615",
+   "sha256": "089c1c648f86a84f3df635ff50f542077aded34d9f19dea6f31f54f0c18acd06",
+   "wayback": "https://web.archive.org/web/20021011141615id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=18949"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-2476.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=2476",
+   "ts": "20021012065147",
+   "sha256": "e135c73a85bcd3c0e021722ae35b52e1afd51ef8c839b27a1682d0ad18337ce5",
+   "wayback": "https://web.archive.org/web/20021012065147id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=2476"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-36689.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=36689",
+   "ts": "20020113223236",
+   "sha256": "f5dca09af426e7b215940e4f199aa1355a30227a2cb94114dff66d8dfb731f99",
+   "wayback": "https://web.archive.org/web/20020113223236id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=36689"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-42573.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=42573",
+   "ts": "20021011233418",
+   "sha256": "b3f0f7c4772f425fb97c55025a1e956170d919685d26d5ebbfd1cc59b1671d14",
+   "wayback": "https://web.archive.org/web/20021011233418id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=42573"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-48961.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=48961",
+   "ts": "20021012021606",
+   "sha256": "5452c265b169b97941f2120026febadc5338feb08d247ead6bbe9b8730b2a4c4",
+   "wayback": "https://web.archive.org/web/20021012021606id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=48961"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-54963.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=54963",
+   "ts": "20021012065136",
+   "sha256": "5e535a41ca3ee7be15b662eb5e2b1c68342ac42d8406bb5f38ab2c23e1d9942d",
+   "wayback": "https://web.archive.org/web/20021012065136id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=54963"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-55193.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=55193",
+   "ts": "20021011233952",
+   "sha256": "561221f0f47c5d0cd07202f5c83cc0bc3225117975b37e4ee7d1027e901ebba8",
+   "wayback": "https://web.archive.org/web/20021011233952id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=55193"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-5712.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=5712",
+   "ts": "20021012064932",
+   "sha256": "574c68f0465ad3a52f697bd0c318862d5eef384b846e8179d5d4a6b20a019a9a",
+   "wayback": "https://web.archive.org/web/20021012064932id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=5712"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-71702.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=71702",
+   "ts": "20021011235240",
+   "sha256": "558b9227b0717e02037327f6b4d0b106416e55efa7e3df1cfa18c3045b48542c",
+   "wayback": "https://web.archive.org/web/20021011235240id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=71702"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-75917.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=75917",
+   "ts": "20020106145953",
+   "sha256": "80358f0b7eca6c3207dbb3221221e351176308dd7d419bf1a2be4826285dc283",
+   "wayback": "https://web.archive.org/web/20020106145953id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=75917"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-889.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=889",
+   "ts": "20021012065843",
+   "sha256": "1c0c28695df200ff79aa086c16349a92204624ecab1125b73c40b9dbd20fcb93",
+   "wayback": "https://web.archive.org/web/20021012065843id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=889"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-91786.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=91786",
+   "ts": "20021011235214",
+   "sha256": "5da11e2e5d6dadf4a12f534c66ea1b696f56fca8412d17edce6c1085499bb713",
+   "wayback": "https://web.archive.org/web/20021011235214id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=91786"
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-9554.html": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=9554",
+   "ts": "20021012070409",
+   "sha256": "2d9d7feb03f4578e23181ea4ebef18259fe8329b03c9c0627187678d5ee48da9",
+   "wayback": "https://web.archive.org/web/20021012070409id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/MyThemePark.asp?PlayerID=9554"
+  },
+  "/tpw/gameregister/us/mythemepark/top10parks.asp": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/top10parks.asp",
+   "ts": "20011031023843",
+   "sha256": "770dd055e595b26563e4685d8a8c79a36d9c6fa7ed05e786d42bbe82d2e0c05c",
+   "wayback": "https://web.archive.org/web/20011031023843id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/top10parks.asp"
+  },
+  "/tpw/gameregister/us/mythemepark/top10players.asp": {
+   "original": "http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/top10players.asp",
+   "ts": "20020212054533",
+   "sha256": "e69e97f2908485a4522269ec4abf3ebdda0d4dc484e1434c07bae9d6c22fc3f5",
+   "wayback": "https://web.archive.org/web/20020212054533id_/http://www.simthemepark.com:80/tpw/gameregister/us/mythemepark/top10players.asp"
+  },
+  "/tpw/rides/ridebrochure/images/left.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/rides/ridebrochure/images/left.jpg",
+   "ts": "20010827001704",
+   "sha256": "8c0b66975ddbbe549ecf7add8ae6586e1fd0ffb1e36fe2654ff7917a4d451edf",
+   "wayback": "https://web.archive.org/web/20010827001704id_/http://themeparkworld.com:80/tpw/rides/ridebrochure/images/left.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/rides/ridebrochure/images/left.jpg"
+  },
+  "/tpw/rides/ridebrochure/images/right.jpg": {
+   "original": "http://www.themeparkworld.com:80/tpw/rides/ridebrochure/images/right.jpg",
+   "ts": "20010623203258",
+   "sha256": "9d8c6d6687fce61b4b1e2bafbcb8863553e6c2f1850b33a69d4a32845359e623",
+   "wayback": "https://web.archive.org/web/20010623203258id_/http://www.themeparkworld.com:80/tpw/rides/ridebrochure/images/right.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/rides/ridebrochure/images/right.jpg"
+  },
+  "/tpw/rides/ridebrochure/images/topleft.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/rides/ridebrochure/images/topleft.jpg",
+   "ts": "20010905225733",
+   "sha256": "1f9ab50c61e5cc3bf282da1b6e45d90f8f7b32963cea6dcc3eadd472184fac7b",
+   "wayback": "https://web.archive.org/web/20010905225733id_/http://themeparkworld.com:80/tpw/rides/ridebrochure/images/topleft.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/rides/ridebrochure/images/topleft.jpg"
+  },
+  "/tpw/rides/ridebrochure/images/topright.jpg": {
+   "original": "http://themeparkworld.com:80/tpw/rides/ridebrochure/images/topright.jpg",
+   "ts": "20010905232220",
+   "sha256": "4adeaa1e2832b58384c536ebab75d6e274d7acdb7064dc861719e4a0a7b7377d",
+   "wayback": "https://web.archive.org/web/20010905232220id_/http://themeparkworld.com:80/tpw/rides/ridebrochure/images/topright.jpg",
+   "substitute": true,
+   "substitute_for": "http://www.simthemepark.com/tpw/rides/ridebrochure/images/topright.jpg"
+  },
+  "/tpw/us/uk/generic/games_toys/content/dcr/gnome.dcr": {
+   "original": "http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/gnome.dcr",
+   "ts": "20020103132805",
+   "sha256": "95b6697c3bb095492cbb570801b1c59ab4a450e910873c5e864ab740da6d50ff",
+   "wayback": "https://web.archive.org/web/20020103132805id_/http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/gnome.dcr"
+  },
+  "/tpw/us/uk/generic/games_toys/content/dcr/jload.dcr": {
+   "original": "http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/jload.dcr",
+   "ts": "20010623085030",
+   "sha256": "4ded71a3aa0ef57802b83b8bd9e4efb76d24e44328d7e95617a6d55a9f310a68",
+   "wayback": "https://web.archive.org/web/20010623085030id_/http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/jload.dcr"
+  },
+  "/tpw/us/uk/generic/games_toys/content/dcr/jungle.dcr": {
+   "original": "http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/jungle.dcr",
+   "ts": "20010924023311",
+   "sha256": "cddcf1a388df848cc3d21e8f0beb214815022948d0b406cf29186908985bacb2",
+   "wayback": "https://web.archive.org/web/20010924023311id_/http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/jungle.dcr"
+  },
+  "/tpw/us/uk/generic/games_toys/content/dcr/kangol.dcr": {
+   "original": "http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/kangol.dcr",
+   "ts": "20010623085618",
+   "sha256": "cd4bb9112f419d508aae6cb350dc8048e086374baef8b46fa5fbcdb53ba455d0",
+   "wayback": "https://web.archive.org/web/20010623085618id_/http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/kangol.dcr"
+  },
+  "/tpw/us/uk/generic/games_toys/content/dcr/merlin.dcr": {
+   "original": "http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/merlin.dcr",
+   "ts": "20011105044608",
+   "sha256": "68f4e4be715eb1d8bdb06b8974837a4cca368f448f96369ca16d720163be1602",
+   "wayback": "https://web.archive.org/web/20011105044608id_/http://www.simthemepark.com:80/tpw/us/uk/generic/games_toys/content/dcr/merlin.dcr"
+  },
+  "/tpw/us/uk/shocked/wonder_land/index.swf": {
+   "original": "http://www.simthemepark.com:80/tpw/us/uk/shocked/wonder_land/index.swf",
+   "ts": "20001017171422",
+   "sha256": "268aa164a772ef73f122ad070963c35f9939d188eef9b11ff5cbb856a72cfb20",
+   "wayback": "https://web.archive.org/web/20001017171422id_/http://www.simthemepark.com:80/tpw/us/uk/shocked/wonder_land/index.swf"
+  },
+  "/tpw/us/uk/shocked/wonder_land/logo.swf": {
+   "original": "http://www.simthemepark.com:80/tpw/us/uk/shocked/wonder_land/logo.swf",
+   "ts": "20001010133937",
+   "sha256": "591a8642729047edba50bc2a5ca6fdd6b9c4a0b69b9f4cbc4235749d524afe82",
+   "wayback": "https://web.archive.org/web/20001010133937id_/http://www.simthemepark.com:80/tpw/us/uk/shocked/wonder_land/logo.swf"
+  }
+ },
+ "queries": {
+  "/mainus/main.htm": {
+   "style=s08subcat": {
+    "file": "/mainus/main.htm__style-s08subcat.html",
+    "ts": "20010717133942"
+   }
+  },
+  "/tpw/enter/door2.asp": {
+   "change=yes": {
+    "file": "/tpw/enter/door2.asp__change-yes.html",
+    "ts": "20000619192248"
+   }
+  },
+  "/tpw/gameregister/us/mythemepark/mythemepark.asp": {
+   "playerid=120437": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-120437.html",
+    "ts": "20021011141936"
+   },
+   "playerid=18949": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-18949.html",
+    "ts": "20021011141615"
+   },
+   "playerid=2476": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-2476.html",
+    "ts": "20021012065147"
+   },
+   "playerid=36689": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-36689.html",
+    "ts": "20020113223236"
+   },
+   "playerid=42573": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-42573.html",
+    "ts": "20021011233418"
+   },
+   "playerid=48961": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-48961.html",
+    "ts": "20021012021606"
+   },
+   "playerid=54963": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-54963.html",
+    "ts": "20021012065136"
+   },
+   "playerid=55193": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-55193.html",
+    "ts": "20021011233952"
+   },
+   "playerid=5712": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-5712.html",
+    "ts": "20021012064932"
+   },
+   "playerid=71702": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-71702.html",
+    "ts": "20021011235240"
+   },
+   "playerid=75917": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-75917.html",
+    "ts": "20020106145953"
+   },
+   "playerid=889": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-889.html",
+    "ts": "20021012065843"
+   },
+   "playerid=91786": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-91786.html",
+    "ts": "20021011235214"
+   },
+   "playerid=9554": {
+    "file": "/tpw/gameregister/us/mythemepark/mythemepark.asp__playerid-9554.html",
+    "ts": "20021012070409"
+   }
+  }
+ },
+ "history_files": {}
+}
