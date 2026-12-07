@@ -40,6 +40,7 @@ body_fg = "#FFFFFF"
 link = "#FFE27A"
 accent = "#FFCC33"                    # older-version state and year titles
 old_bg = "#5A3D1A"                    # background of the bar on an older version
+old_fg = "#1D3F66"                    # dark text on the yellow OLDER VERSION label
 strong = "#FFCC33"                    # bold text of the bar on the blue page
 muted = "#CFE0F2"                     # grey notes of the versions menu, light on the blue page
 off_bg = "#4A7AAA"
