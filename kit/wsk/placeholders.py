@@ -60,6 +60,7 @@ ATTR_RE = re.compile(
     r"""\b(?P<name>[a-zA-Z-]+)\s*=\s*(?:"(?P<dq>[^"]*)"|'(?P<sq>[^']*)'|(?P<uq>[^\s>"']+))""")
 SRC_RE = re.compile(r"""(\bsrc\s*=\s*)(?:"[^"]*"|'[^']*'|[^\s>"']+)""", re.IGNORECASE)
 BASE_RE = re.compile(r"""<base\s+href\s*=\s*["']([^"']+)["']""", re.IGNORECASE)
+FTP_RE = re.compile(r"\s*ftp:", re.IGNORECASE)
 SPACER_RE = re.compile(r"(?:^|[/_-])(clear|spacer|space|pixel|pix|blank|dot|trans|transparent|shim|1x1)"
                        r"[\w-]*\.(gif|png|jpe?g)$", re.IGNORECASE)
 TITLE = "This image was not archived"
@@ -183,11 +184,18 @@ def process(site, path, rel, colours, check, stats, flash=False, spacers=(), fou
         if tag[:6].lower() == "<input" and a.get("type", "").lower() != "image":
             return tag
         src = a.get("src", "").strip()
-        if not src or is_inert(src) or is_external(src):
+        if not src or is_inert(src):
             return tag
-        fs, _target = resolve_internal(public, src_rel, src)
-        if fs and fs != "ESCAPE":
-            return tag
+        _target = None
+        if is_external(src):
+            # Browsers do not load images from FTP servers. Such an image
+            # can never show, thus it gets a box like a missing image.
+            if not FTP_RE.match(src):
+                return tag
+        else:
+            fs, _target = resolve_internal(public, src_rel, src)
+            if fs and fs != "ESCAPE":
+                return tag
         w, h = size(a.get("width")), size(a.get("height"))
         name = posixpath.basename(src.split("?", 1)[0].split("#", 1)[0])
         spacer = bool(SPACER_RE.search(name)) or name.lower() in spacers or \
@@ -195,7 +203,8 @@ def process(site, path, rel, colours, check, stats, flash=False, spacers=(), fou
         new_src = svg(w, h, a.get("alt", "").strip(), colours, spacer)
         stats["spacers" if spacer else "images"] += 1
         if found is not None and not spacer:
-            found.add(("image", "/" + (_target or src), rel))
+            found.add(("image", src if _target is None and FTP_RE.match(src)
+                       else "/" + (_target or src), rel))
         out = SRC_RE.sub(lambda s: s.group(1) + '"' + new_src + '"', tag, count=1)
         if not spacer and "title" not in a:
             out = out[:-1].rstrip("/").rstrip() + ' title="%s">' % TITLE
