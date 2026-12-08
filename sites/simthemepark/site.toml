@@ -99,11 +99,61 @@ fill = ""                             # default: [theme] body_bg
 border = ""                           # default: [theme] accent
 text = ""                             # default: [theme] body_fg
 
+# The home page sends the language form to simtpredirect.asp, tpwredirect.asp
+# or ps2redirect.asp (redirect.asp in 2000). These server programs sent the
+# visitor to the folder of the language: main.htm for "Shocked", html_frame.htm
+# for "Non-Shocked", tpwps2.html for PS2. The archive has no useful capture of
+# them, and a static host cannot accept a POST. This script opens the same page
+# in the browser. When we do not have that page, it opens the other version of
+# the same language. With no language, it opens help.html, as redirect.asp did.
+[[compat]]
+contains = "redirect.asp"
+js = '''(function(){
+var M={simtpredirect:{English:"mainus",Portugues:"mainbra"},
+tpwredirect:{English:"main",German:"mainger",Spanish:"mainspa",French:"mainfre",Italian:"mainiti",Dutch:"maindut",Swedish:"mainswe",Japanese:"mainjap"},
+ps2redirect:{English:"ps2",German:"germanps2",French:"frenchps2"},
+redirect:{EnglishUS:"mainus",Brazil:"mainbra",EnglishUK:"main",German:"mainger",Spanish:"mainspa",French:"mainfre",Italian:"mainiti",Dutch:"maindut",Swedish:"mainswe"}};
+function go(f){
+var m=/(?:^|\/)(simtpredirect|tpwredirect|ps2redirect|redirect)\.asp$/i.exec((f.getAttribute("action")||"").split("?")[0]);
+if(!m)return false;
+var k=m[1].toLowerCase(),lang="",shock="",i,e,d,c;
+for(i=0;i<f.elements.length;i++){e=f.elements[i];
+if(e.tagName=="SELECT")lang=e.value;
+else if(/shocked$/i.test(e.name||"")&&(e.type!="radio"||e.checked))shock=e.value;}
+d=M[k][lang];
+if(!d){location.href="/help.html";return true;}
+c=k=="ps2redirect"?["tpwps2.html","tpwps2_main.htm"]:shock=="no"?["html_frame.htm","main.htm"]:["main.htm","html_frame.htm"];
+c=c.map(function(p){return "/"+d+"/"+p;});
+(function t(j){if(j>=c.length){location.href=c[0];return;}
+fetch(c[j],{method:"HEAD"}).then(function(r){if(r.ok)location.href=c[j];else t(j+1);},function(){t(j+1);});})(0);
+return true;}
+document.addEventListener("submit",function(ev){if(go(ev.target))ev.preventDefault();},true);
+var s=HTMLFormElement.prototype.submit;
+HTMLFormElement.prototype.submit=function(){if(!go(this))s.call(this);};
+})();'''
+
+# The language boxes of the home page are layers at a fixed distance from the
+# top of the page. The archive notice and the PAGE HISTORY bar push the page
+# down, so this script moves the layers down by the same distance. The page
+# centres the layers only after all images load, and the EA footer image can
+# make this slow. Until then, the box shows at the left edge. This script
+# centres the layers when the page text is ready.
+[[compat]]
+contains = "BW_centerLayers"
+js = '''document.addEventListener("DOMContentLoaded",function(){
+var b=document.body,a=document.querySelectorAll("table.vp,table[role=note]"),i,e,s,y=0,m;
+if(a.length){e=a[a.length-1];y=e.getBoundingClientRect().bottom+window.scrollY+(parseFloat(getComputedStyle(e).marginBottom)||0)-(parseFloat(getComputedStyle(b).marginTop)||0);}
+a=b.querySelectorAll("div[id][style]");
+for(i=0;i<a.length;i++){s=a[i].style;if(y>0&&s.position=="absolute"&&s.top)s.top=(parseFloat(s.top)+y)+"px";}
+m=/BW_centerLayers\([^)]*\)/.exec(b.getAttribute("onload")||"");
+if(m&&window.BW_centerLayers){try{(new Function(m[0]))();}catch(x){}}
+});'''
+
 [flash]
 ruffle_url = "https://unpkg.com/@ruffle-rs/ruffle"
 
 [localize]
-wayback_hosts = []                    # links to files on these hosts go to their capture (see the requisites tool, --external)
+wayback_hosts = ["images.ea.com"]     # the privacy logo in the footer of the home page
 
 [crosslinks]
 enabled = true

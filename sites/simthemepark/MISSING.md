@@ -221,6 +221,29 @@ The Internet Archive has no capture of these files, on `simthemepark.com` or on 
 | `/mainus/botleft.jpg` | `/mainus/patch/bottom.htm` | `simthemepark.com` has no capture. The index of `themeparkworld.com` has one capture (27 Nov 2004), but the Wayback Machine sends "not found" for it. |
 | `/tpw/ea_extras/frame/images/left.jpg` | `/tpw/ea_extras/frame/left.htm` | `simthemepark.com` has no capture. `themeparkworld.com` has only redirect or error captures. |
 
+## Files that come from the Wayback Machine
+
+Some pages show the privacy logo of Electronic Arts from `images.ea.com`. That host does not send the files now. We do not keep these files on this site. The pages show the capture in the Wayback Machine:
+
+| File | Pages |
+| --- | --- |
+| `http://images.ea.com/footer/new_privacycertified.jpg` | The home page (`/`). |
+| `http://images.ea.com/footer/priv.gif` | The registration pages (`/tpw/gameregister/reg/`) and older versions of the bottom frames from 2000 and 2001. |
+
+The script `/common/esrb.js` writes the same logo into the bottom frame of the US pages (for example `/mainus/bottom.htm`). The build cannot change an address in a script, so this logo does not show.
+
+## Server programs of the home page
+
+The home page sends the language form to `simtpredirect.asp`, `tpwredirect.asp` or `ps2redirect.asp`. Older versions send it to `redirect.asp`. These programs sent the visitor to the folder of the selected language. The Internet Archive has only empty or redirect captures of them. On this site, a script in the page opens the same folder:
+
+| Form | Language | Folder |
+| --- | --- | --- |
+| SimThemePark | English, Português | `/mainus/`, `/mainbra/` |
+| Theme Park World | English, Deutsch, Español, Français, Italiano, Nederlands, Svenska, Japanese | `/main/`, `/mainger/`, `/mainspa/`, `/mainfre/`, `/mainiti/`, `/maindut/`, `/mainswe/`, `/mainjap/` |
+| Theme Park World PS2 | English, Deutsch, Français | `/ps2/`, `/germanps2/`, `/frenchps2/` |
+
+"Shocked" opens `main.htm` and "Non-Shocked" opens `html_frame.htm`. When we do not have that page, the script opens the other page of the same folder. With no language, the script opens `/help.html`, as `redirect.asp` did. We do not have a page of `/mainjap/`.
+
 <!-- substitutes:start --> (the place tool writes this block; do not edit it)
 
 ## Files from a sister site (substitutes)
