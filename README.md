@@ -21,7 +21,6 @@ Electronic Arts published these games. Bullfrog Productions developed them. Elec
 ## Repo layout
 
 ```
-.commit-identity         the allowed commit author
 kit/                     pinned copy of WaybackSiteKit (do not edit)
 sites/
   <site>/
